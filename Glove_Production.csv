@@ -1,0 +1,1001 @@
+Date,Factory Location,Product Brand,Product Model,Units Produced,Target Units,Defects Found,Downtime (Mins),Energy Consumption (kWh),Water Consumption (Liters)
+1/1/2024,Koggala,MaxiFlex,Ultra,1687,2105,54,20,1108,3054
+1/1/2024,Wathupitiwala,MaxiDry,Ultra,2961,1639,36,120,574,2136
+1/1/2024,Wathupitiwala,MaxiFlex,Zero,885,1512,44,89,1148,2182
+1/1/2024,Koggala,MaxiDry,Zero,2709,2153,18,85,1344,2176
+1/1/2024,Katunayake Phase 2,MaxiFlex,Endurance,2673,2619,41,145,1154,4289
+1/1/2024,Koggala,MaxiCut,Zero,2442,2329,51,114,505,5166
+1/2/2024,Katunayake Phase 2,MaxiChem,Endurance,2274,1558,41,148,1408,5050
+1/2/2024,Wathupitiwala,MaxiDry,Ultimate,2736,1799,44,73,520,4850
+1/2/2024,Wathupitiwala,MaxiCut,Zero,1142,2046,12,154,1119,2610
+1/3/2024,Koggala,MaxiChem,Zero,1202,1906,50,38,715,4682
+1/4/2024,Koggala,MaxiChem,Zero,2886,1670,46,81,1258,3881
+1/4/2024,Katunayake Phase 2,MaxiCut,Ultra,1128,1735,70,43,1499,3386
+1/4/2024,Katunayake Phase 2,MaxiCut,Zero,2039,2799,66,48,525,4335
+1/4/2024,Katunayake Phase 1,MaxiFlex,Endurance,1137,1672,55,149,1103,2975
+1/5/2024,Koggala,MaxiDry,Ultimate,2491,1807,68,76,1364,2212
+1/5/2024,Wathupitiwala,MaxiChem,Zero,2389,2566,27,36,1446,3038
+1/5/2024,Koggala,MaxiChem,Zero,1793,1683,30,111,613,4355
+1/5/2024,Katunayake Phase 2,MaxiChem,Zero,1352,1592,3,161,1405,4734
+1/5/2024,Katunayake Phase 1,MaxiChem,Endurance,2724,2343,58,115,1199,4906
+1/6/2024,Koggala,MaxiChem,Ultra,2137,2232,7,3,951,4696
+1/6/2024,Katunayake Phase 2,MaxiFlex,Zero,2638,2315,65,167,810,2824
+1/6/2024,Katunayake Phase 1,MaxiChem,Endurance,2770,2358,28,147,920,4274
+1/6/2024,Katunayake Phase 1,MaxiDry,Zero,2618,2379,22,122,551,5498
+1/7/2024,Koggala,MaxiChem,Ultimate,2995,2069,71,80,605,3599
+1/7/2024,Wathupitiwala,MaxiFlex,Endurance,1789,2405,59,167,1060,3639
+1/8/2024,Katunayake Phase 1,MaxiDry,Zero,2281,2760,68,35,710,3678
+1/8/2024,Katunayake Phase 1,MaxiChem,Ultimate,2713,2755,34,94,1221,3777
+1/8/2024,Katunayake Phase 1,MaxiCut,Ultra,2788,1665,28,134,1253,5024
+1/9/2024,Koggala,MaxiCut,Ultra,2940,2437,19,171,1227,2037
+1/9/2024,Koggala,MaxiDry,Zero,1620,1895,22,44,1102,3808
+1/9/2024,Koggala,MaxiCut,Ultra,2381,1571,71,25,742,4166
+1/10/2024,Katunayake Phase 1,MaxiCut,Zero,2713,1603,6,68,733,4795
+1/10/2024,Katunayake Phase 1,MaxiChem,Endurance,2481,2069,47,85,1312,5751
+1/12/2024,Wathupitiwala,MaxiDry,Endurance,818,2197,13,56,1290,3913
+1/12/2024,Koggala,MaxiDry,Endurance,2227,2452,37,4,561,3777
+1/12/2024,Wathupitiwala,MaxiChem,Zero,917,1530,61,56,574,5719
+1/13/2024,Katunayake Phase 2,MaxiChem,Ultra,2613,2503,41,128,1409,5515
+1/13/2024,Koggala,MaxiDry,Ultimate,1213,2400,37,130,1276,2058
+1/13/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2166,2040,31,96,1050,2550
+1/13/2024,Wathupitiwala,MaxiCut,Endurance,1256,2159,31,52,1297,3513
+1/14/2024,Koggala,MaxiDry,Zero,1460,2121,76,113,1015,2230
+1/14/2024,Wathupitiwala,MaxiChem,Ultimate,1492,2621,51,73,730,4345
+1/14/2024,Koggala,MaxiChem,Zero,2459,2154,37,1,1460,3405
+1/14/2024,Koggala,MaxiChem,Zero,2318,2583,53,68,1057,3385
+1/15/2024,Wathupitiwala,MaxiCut,Zero,2527,2424,21,146,1042,3438
+1/15/2024,Wathupitiwala,MaxiChem,Endurance,1529,1788,63,21,1334,2340
+1/15/2024,Katunayake Phase 1,MaxiDry,Zero,1359,2253,71,50,1258,5602
+1/16/2024,Wathupitiwala,MaxiDry,Ultimate,2282,1555,0,85,515,2667
+1/17/2024,Katunayake Phase 2,MaxiFlex,Ultimate,1503,2614,0,143,770,3937
+1/18/2024,Katunayake Phase 2,MaxiDry,Ultimate,1482,2491,56,107,857,2998
+1/19/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2041,1547,9,67,1033,4414
+1/19/2024,Katunayake Phase 2,MaxiFlex,Endurance,1044,2634,7,150,1366,5292
+1/20/2024,Katunayake Phase 2,MaxiCut,Zero,987,1787,45,77,1296,3527
+1/20/2024,Wathupitiwala,MaxiCut,Ultimate,1484,2148,58,55,1253,2784
+1/20/2024,Koggala,MaxiFlex,Ultra,1094,1946,50,101,673,3658
+1/21/2024,Wathupitiwala,MaxiChem,Endurance,1858,1776,56,6,1230,2378
+1/21/2024,Katunayake Phase 2,MaxiCut,Endurance,1223,2708,75,96,678,2833
+1/22/2024,Katunayake Phase 1,MaxiChem,Ultra,2747,2392,67,4,728,4132
+1/22/2024,Katunayake Phase 2,MaxiCut,Zero,2310,2327,69,106,575,2990
+1/22/2024,Katunayake Phase 2,MaxiDry,Endurance,2652,2424,47,105,592,3416
+1/23/2024,Katunayake Phase 1,MaxiFlex,Ultra,2732,1869,63,123,1308,2368
+1/23/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2178,2594,47,105,1459,3893
+1/25/2024,Katunayake Phase 1,MaxiFlex,Endurance,825,1769,50,56,933,4502
+1/25/2024,Wathupitiwala,MaxiDry,Endurance,824,1918,49,31,1062,2502
+1/25/2024,Wathupitiwala,MaxiDry,Ultimate,1359,2074,40,98,1151,5998
+1/26/2024,Koggala,MaxiChem,Zero,2793,1505,57,87,672,3357
+1/26/2024,Katunayake Phase 1,MaxiChem,Endurance,2235,2028,23,80,1364,2597
+1/26/2024,Koggala,MaxiChem,Zero,1346,2194,41,83,997,4865
+1/27/2024,Koggala,MaxiCut,Zero,1682,1576,74,6,1469,5513
+1/28/2024,Koggala,MaxiChem,Ultimate,2896,2257,44,15,619,5584
+1/28/2024,Wathupitiwala,MaxiCut,Ultimate,1131,2446,0,68,1351,4518
+1/28/2024,Katunayake Phase 2,MaxiCut,Zero,899,2772,34,68,685,5975
+1/28/2024,Katunayake Phase 2,MaxiChem,Ultimate,1460,2232,5,60,960,5722
+1/28/2024,Wathupitiwala,MaxiCut,Zero,821,1768,60,62,1252,5738
+1/29/2024,Koggala,MaxiDry,Zero,1658,1750,30,133,895,4764
+1/29/2024,Katunayake Phase 2,MaxiChem,Ultimate,2405,2650,42,168,598,3658
+1/30/2024,Katunayake Phase 2,MaxiFlex,Endurance,864,2548,73,178,1057,2566
+1/31/2024,Katunayake Phase 1,MaxiDry,Ultra,868,2297,30,34,632,2581
+2/2/2024,Koggala,MaxiFlex,Zero,1354,1862,61,25,1385,5979
+2/2/2024,Katunayake Phase 1,MaxiFlex,Ultra,2627,1538,41,50,1278,2674
+2/2/2024,Koggala,MaxiCut,Ultra,2645,1904,72,62,509,5614
+2/3/2024,Katunayake Phase 2,MaxiFlex,Ultra,1500,2238,73,61,1109,3398
+2/3/2024,Koggala,MaxiChem,Zero,1251,2042,29,127,1363,3412
+2/3/2024,Katunayake Phase 1,MaxiFlex,Endurance,2622,2009,0,55,829,5622
+2/3/2024,Wathupitiwala,MaxiDry,Zero,2720,1854,61,147,732,5174
+2/4/2024,Katunayake Phase 1,MaxiChem,Zero,2186,1948,78,134,1022,4017
+2/4/2024,Wathupitiwala,MaxiFlex,Ultra,1357,1691,53,73,677,5527
+2/4/2024,Katunayake Phase 2,MaxiFlex,Ultra,1858,2328,6,41,1187,4116
+2/4/2024,Koggala,MaxiChem,Endurance,1198,1798,64,24,1083,5699
+2/4/2024,Wathupitiwala,MaxiFlex,Zero,1020,1638,44,177,1400,3242
+2/5/2024,Wathupitiwala,MaxiChem,Ultra,860,2381,37,141,620,2132
+2/5/2024,Koggala,MaxiCut,Ultra,1898,1669,63,65,1165,2842
+2/5/2024,Katunayake Phase 1,MaxiChem,Ultimate,973,2730,52,44,1210,5948
+2/5/2024,Koggala,MaxiCut,Endurance,1464,2435,13,178,1175,5261
+2/6/2024,Wathupitiwala,MaxiCut,Ultimate,1702,2280,2,77,546,2915
+2/6/2024,Wathupitiwala,MaxiDry,Ultra,1283,2555,57,124,555,4801
+2/6/2024,Katunayake Phase 1,MaxiChem,Zero,2732,2013,37,41,545,4275
+2/7/2024,Katunayake Phase 1,MaxiCut,Endurance,2007,2401,65,153,584,3759
+2/7/2024,Koggala,MaxiDry,Ultimate,2970,2478,63,16,798,5061
+2/8/2024,Katunayake Phase 2,MaxiCut,Ultimate,1710,2343,33,136,538,2444
+2/8/2024,Wathupitiwala,MaxiFlex,Endurance,1212,1512,6,169,1473,3573
+2/8/2024,Katunayake Phase 1,MaxiCut,Ultimate,1712,2444,58,123,1270,5354
+2/8/2024,Katunayake Phase 1,MaxiChem,Zero,1447,2354,77,47,557,4291
+2/8/2024,Wathupitiwala,MaxiChem,Zero,1729,2198,5,122,888,2378
+2/8/2024,Wathupitiwala,MaxiFlex,Ultra,1320,2415,79,86,882,5046
+2/8/2024,Katunayake Phase 2,MaxiCut,Zero,2794,2710,76,12,565,4105
+2/9/2024,Koggala,MaxiCut,Endurance,1743,2753,63,81,1334,4042
+2/10/2024,Katunayake Phase 1,MaxiDry,Ultra,1579,2161,76,141,606,4739
+2/10/2024,Koggala,MaxiChem,Ultimate,1797,1746,29,20,1024,4784
+2/10/2024,Wathupitiwala,MaxiDry,Endurance,1499,1841,42,170,961,2806
+2/11/2024,Katunayake Phase 1,MaxiDry,Ultimate,1706,2139,67,9,736,5543
+2/11/2024,Wathupitiwala,MaxiDry,Ultra,1015,1619,59,2,883,3138
+2/11/2024,Katunayake Phase 2,MaxiCut,Ultra,1641,2651,16,9,1020,4681
+2/12/2024,Koggala,MaxiCut,Ultimate,2276,1844,59,146,987,4177
+2/12/2024,Katunayake Phase 2,MaxiFlex,Endurance,1034,1665,75,38,982,4513
+2/13/2024,Katunayake Phase 1,MaxiChem,Ultra,2593,2722,3,129,834,4737
+2/13/2024,Katunayake Phase 2,MaxiDry,Endurance,2426,2160,34,98,1196,3259
+2/13/2024,Koggala,MaxiDry,Zero,2348,1882,28,32,896,5803
+2/13/2024,Katunayake Phase 1,MaxiChem,Zero,1205,1964,79,174,640,4470
+2/14/2024,Wathupitiwala,MaxiCut,Endurance,2574,2004,15,96,569,5243
+2/15/2024,Wathupitiwala,MaxiChem,Endurance,2222,1726,22,172,735,2420
+2/15/2024,Katunayake Phase 2,MaxiDry,Endurance,2273,2770,6,18,1037,4869
+2/15/2024,Koggala,MaxiChem,Ultimate,1403,1864,7,143,1155,4555
+2/16/2024,Koggala,MaxiChem,Zero,1559,2260,16,152,1464,4094
+2/16/2024,Wathupitiwala,MaxiChem,Endurance,2429,2106,77,126,616,3439
+2/16/2024,Wathupitiwala,MaxiDry,Endurance,1845,1665,35,153,1226,2371
+2/16/2024,Katunayake Phase 2,MaxiChem,Zero,1448,2310,68,102,995,3057
+2/16/2024,Koggala,MaxiDry,Ultimate,915,2524,32,104,940,4941
+2/17/2024,Katunayake Phase 2,MaxiDry,Ultra,1618,2451,3,140,1325,2395
+2/17/2024,Koggala,MaxiCut,Zero,2864,2731,35,114,1172,5620
+2/17/2024,Katunayake Phase 2,MaxiChem,Ultimate,1203,1636,21,79,835,5631
+2/18/2024,Katunayake Phase 2,MaxiDry,Ultra,1514,2298,52,117,1265,5949
+2/18/2024,Wathupitiwala,MaxiDry,Endurance,2477,1520,20,17,768,2760
+2/19/2024,Katunayake Phase 1,MaxiCut,Ultimate,1527,2510,62,127,978,2266
+2/20/2024,Koggala,MaxiChem,Ultra,1249,2356,24,122,924,5981
+2/20/2024,Katunayake Phase 1,MaxiDry,Endurance,1951,2388,66,91,1192,4621
+2/20/2024,Katunayake Phase 1,MaxiCut,Zero,912,1529,63,79,912,5951
+2/20/2024,Katunayake Phase 1,MaxiChem,Endurance,1357,1865,71,99,1337,4279
+2/20/2024,Katunayake Phase 2,MaxiCut,Ultimate,1787,2463,41,150,1028,5062
+2/20/2024,Koggala,MaxiChem,Endurance,1845,2248,22,113,1121,4264
+2/21/2024,Katunayake Phase 1,MaxiFlex,Ultra,2261,2056,29,60,724,4829
+2/21/2024,Koggala,MaxiFlex,Ultimate,1255,2530,6,149,915,3969
+2/21/2024,Katunayake Phase 1,MaxiDry,Ultra,1077,2348,66,23,567,2834
+2/22/2024,Katunayake Phase 2,MaxiDry,Endurance,2649,2399,34,79,671,2232
+2/22/2024,Wathupitiwala,MaxiFlex,Endurance,982,2635,53,121,1472,2020
+2/22/2024,Wathupitiwala,MaxiChem,Ultra,2743,2397,33,31,800,3463
+2/22/2024,Koggala,MaxiChem,Ultimate,2217,1809,66,111,963,4413
+2/22/2024,Katunayake Phase 2,MaxiDry,Endurance,2723,2371,51,39,1378,2344
+2/22/2024,Wathupitiwala,MaxiDry,Ultimate,1985,1949,14,111,847,2870
+2/22/2024,Katunayake Phase 1,MaxiFlex,Ultra,2786,2347,26,77,758,4349
+2/23/2024,Katunayake Phase 2,MaxiChem,Endurance,1876,1929,48,10,1010,2074
+2/23/2024,Wathupitiwala,MaxiChem,Zero,2870,2143,79,73,1326,2604
+2/23/2024,Katunayake Phase 2,MaxiCut,Ultra,2014,1770,47,36,1385,2797
+2/23/2024,Wathupitiwala,MaxiFlex,Endurance,2592,2760,25,142,769,4423
+2/23/2024,Koggala,MaxiDry,Ultra,1076,2014,42,139,1406,2598
+2/23/2024,Wathupitiwala,MaxiFlex,Zero,2247,2562,42,165,972,3370
+2/23/2024,Wathupitiwala,MaxiCut,Endurance,1182,2004,69,81,1110,3672
+2/24/2024,Koggala,MaxiDry,Ultra,2421,2652,74,97,1145,2555
+2/25/2024,Koggala,MaxiCut,Endurance,1007,2762,2,26,1165,5951
+2/25/2024,Katunayake Phase 1,MaxiChem,Ultra,2215,2732,6,171,1033,5650
+2/26/2024,Katunayake Phase 2,MaxiChem,Zero,1806,2344,15,157,1033,2402
+2/27/2024,Koggala,MaxiCut,Ultra,1862,2257,24,105,1348,2224
+2/27/2024,Katunayake Phase 1,MaxiFlex,Ultra,2799,2731,71,43,955,4450
+2/27/2024,Wathupitiwala,MaxiChem,Endurance,1431,2783,52,154,658,5531
+2/27/2024,Wathupitiwala,MaxiFlex,Ultimate,1743,2105,18,55,1073,5077
+2/27/2024,Katunayake Phase 2,MaxiCut,Endurance,1467,2667,6,144,624,4896
+2/27/2024,Katunayake Phase 2,MaxiCut,Ultimate,2609,2552,37,139,1422,2100
+2/28/2024,Katunayake Phase 1,MaxiChem,Ultra,2026,1741,44,112,875,2832
+2/29/2024,Katunayake Phase 1,MaxiChem,Ultimate,2269,1874,44,68,1101,5977
+2/29/2024,Koggala,MaxiCut,Endurance,2323,2149,32,151,1492,2523
+3/1/2024,Katunayake Phase 1,MaxiFlex,Endurance,1317,1507,24,116,1118,5190
+3/1/2024,Koggala,MaxiCut,Zero,1299,1859,57,91,1445,3046
+3/2/2024,Koggala,MaxiChem,Zero,1735,1835,45,35,665,2648
+3/2/2024,Katunayake Phase 1,MaxiFlex,Zero,994,2561,38,160,1094,2667
+3/2/2024,Koggala,MaxiDry,Ultimate,2161,2119,49,124,832,3543
+3/2/2024,Wathupitiwala,MaxiDry,Ultra,1691,2698,51,64,1139,2920
+3/3/2024,Katunayake Phase 2,MaxiDry,Ultimate,941,2519,35,128,1050,5457
+3/3/2024,Katunayake Phase 2,MaxiChem,Zero,2958,1957,11,70,1347,2904
+3/3/2024,Katunayake Phase 1,MaxiDry,Ultimate,2149,2628,24,149,561,4900
+3/3/2024,Katunayake Phase 2,MaxiChem,Zero,2974,1516,33,124,565,3781
+3/5/2024,Katunayake Phase 2,MaxiCut,Ultimate,2261,1600,38,84,1079,4426
+3/5/2024,Katunayake Phase 2,MaxiFlex,Ultra,2290,2137,26,118,943,3043
+3/5/2024,Katunayake Phase 1,MaxiDry,Endurance,1078,1792,44,162,1142,4780
+3/6/2024,Wathupitiwala,MaxiChem,Endurance,1219,2131,16,26,590,2879
+3/6/2024,Katunayake Phase 1,MaxiChem,Zero,1308,1682,39,108,1310,5891
+3/7/2024,Wathupitiwala,MaxiChem,Ultimate,1083,1931,36,14,1443,4126
+3/8/2024,Katunayake Phase 1,MaxiChem,Zero,1456,1660,53,130,1276,5981
+3/8/2024,Wathupitiwala,MaxiCut,Ultra,2828,1621,62,8,1162,2912
+3/9/2024,Katunayake Phase 2,MaxiDry,Endurance,1592,2730,31,10,1396,2976
+3/9/2024,Wathupitiwala,MaxiFlex,Ultimate,2394,2516,46,135,680,2918
+3/9/2024,Wathupitiwala,MaxiFlex,Zero,2748,2779,70,81,1161,3422
+3/9/2024,Wathupitiwala,MaxiChem,Ultimate,1473,2160,36,57,763,2438
+3/10/2024,Koggala,MaxiFlex,Ultimate,2213,1836,50,64,1093,3455
+3/10/2024,Wathupitiwala,MaxiCut,Ultimate,1864,1635,2,166,942,4143
+3/12/2024,Katunayake Phase 2,MaxiFlex,Endurance,1053,2596,33,158,1182,5789
+3/12/2024,Katunayake Phase 2,MaxiDry,Ultimate,2704,2011,8,70,544,5735
+3/13/2024,Koggala,MaxiFlex,Ultra,2349,2051,71,20,605,3880
+3/14/2024,Katunayake Phase 2,MaxiCut,Ultra,2732,1684,55,87,572,2334
+3/15/2024,Katunayake Phase 2,MaxiDry,Zero,938,2745,60,46,1114,4981
+3/15/2024,Wathupitiwala,MaxiCut,Zero,2461,1867,8,43,687,3103
+3/15/2024,Koggala,MaxiFlex,Endurance,2201,1605,67,86,675,2686
+3/15/2024,Katunayake Phase 1,MaxiCut,Ultimate,2351,1670,77,155,590,4268
+3/16/2024,Wathupitiwala,MaxiChem,Zero,1945,1746,79,134,1170,5110
+3/16/2024,Wathupitiwala,MaxiDry,Ultra,822,1711,34,80,1035,3503
+3/16/2024,Katunayake Phase 1,MaxiChem,Zero,1192,1844,5,18,871,3618
+3/18/2024,Koggala,MaxiCut,Zero,1964,2356,48,96,1023,5724
+3/18/2024,Koggala,MaxiDry,Ultimate,1295,1971,15,112,1477,2688
+3/18/2024,Katunayake Phase 1,MaxiCut,Ultimate,953,1914,77,61,921,4799
+3/20/2024,Koggala,MaxiCut,Ultimate,2322,2213,50,57,889,4304
+3/21/2024,Katunayake Phase 1,MaxiChem,Zero,1281,2529,45,178,1302,3108
+3/21/2024,Wathupitiwala,MaxiCut,Ultimate,2255,2431,21,84,1308,4975
+3/21/2024,Katunayake Phase 1,MaxiCut,Zero,2737,2389,62,112,1198,2239
+3/21/2024,Katunayake Phase 1,MaxiFlex,Zero,1853,1502,41,70,1167,2400
+3/22/2024,Koggala,MaxiFlex,Endurance,911,2316,46,169,1080,3831
+3/23/2024,Katunayake Phase 2,MaxiChem,Ultra,1989,2325,30,128,750,2517
+3/23/2024,Wathupitiwala,MaxiCut,Endurance,1935,1866,24,26,546,5083
+3/24/2024,Katunayake Phase 2,MaxiChem,Ultimate,1288,2734,14,174,1076,3220
+3/25/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1005,1683,48,163,851,2920
+3/26/2024,Katunayake Phase 2,MaxiDry,Zero,1728,2746,35,5,1076,3179
+3/26/2024,Katunayake Phase 2,MaxiChem,Ultimate,2147,2167,65,78,1392,5837
+3/26/2024,Koggala,MaxiFlex,Ultra,2808,2055,79,16,1273,2616
+3/28/2024,Katunayake Phase 2,MaxiDry,Ultra,2767,1634,73,81,577,5865
+3/29/2024,Katunayake Phase 1,MaxiCut,Ultra,2988,2443,16,97,1005,2611
+3/29/2024,Katunayake Phase 2,MaxiChem,Zero,2292,2043,75,48,1035,2898
+3/30/2024,Koggala,MaxiCut,Ultra,2760,2114,71,24,1069,2701
+3/30/2024,Katunayake Phase 1,MaxiChem,Ultra,1197,2651,6,169,814,4147
+3/30/2024,Koggala,MaxiCut,Endurance,1367,2458,56,73,1327,2966
+3/30/2024,Wathupitiwala,MaxiChem,Endurance,2958,2668,36,24,1215,3328
+3/31/2024,Katunayake Phase 2,MaxiFlex,Endurance,2096,1608,45,150,769,4810
+4/1/2024,Katunayake Phase 2,MaxiCut,Ultra,939,2216,59,147,668,2664
+4/1/2024,Katunayake Phase 1,MaxiCut,Endurance,1946,2387,51,133,864,3162
+4/1/2024,Katunayake Phase 2,MaxiDry,Endurance,2684,2531,63,9,1384,3442
+4/1/2024,Katunayake Phase 2,MaxiDry,Ultimate,2728,2380,78,174,1368,4262
+4/2/2024,Koggala,MaxiCut,Ultimate,1186,2635,37,25,758,2992
+4/2/2024,Wathupitiwala,MaxiFlex,Endurance,1394,2084,69,70,582,4404
+4/3/2024,Koggala,MaxiChem,Zero,2473,1993,15,147,1023,5263
+4/3/2024,Katunayake Phase 1,MaxiCut,Ultra,2536,2384,17,139,1127,5053
+4/4/2024,Koggala,MaxiDry,Zero,2259,2375,0,70,822,2393
+4/4/2024,Katunayake Phase 2,MaxiDry,Ultra,1680,1998,19,160,810,2925
+4/4/2024,Katunayake Phase 1,MaxiCut,Zero,1690,1504,50,176,827,5994
+4/4/2024,Katunayake Phase 1,MaxiCut,Ultra,2901,1510,14,95,1477,2617
+4/4/2024,Koggala,MaxiFlex,Zero,1242,2501,18,43,1323,4265
+4/5/2024,Koggala,MaxiDry,Ultra,1950,2572,48,81,1134,3023
+4/5/2024,Wathupitiwala,MaxiFlex,Ultimate,1923,1984,35,153,1039,2555
+4/5/2024,Katunayake Phase 1,MaxiFlex,Ultimate,832,1605,38,113,1299,3894
+4/5/2024,Katunayake Phase 1,MaxiChem,Endurance,2836,2316,67,31,1031,2211
+4/5/2024,Katunayake Phase 2,MaxiCut,Ultimate,2497,2568,52,102,825,4261
+4/6/2024,Wathupitiwala,MaxiChem,Zero,1632,1543,26,170,970,2325
+4/6/2024,Katunayake Phase 2,MaxiCut,Ultra,1663,1830,28,143,1480,3726
+4/7/2024,Katunayake Phase 2,MaxiDry,Zero,1375,1813,64,73,1064,3973
+4/7/2024,Katunayake Phase 2,MaxiDry,Zero,2163,2127,68,54,1022,5641
+4/7/2024,Koggala,MaxiCut,Endurance,2338,1751,5,48,640,5192
+4/8/2024,Koggala,MaxiCut,Endurance,2510,1850,50,79,758,2319
+4/8/2024,Katunayake Phase 1,MaxiFlex,Endurance,1708,2367,40,18,1202,2768
+4/8/2024,Wathupitiwala,MaxiFlex,Ultra,1639,2449,72,25,1246,4100
+4/8/2024,Katunayake Phase 2,MaxiDry,Ultimate,2531,2563,35,93,1022,3295
+4/8/2024,Katunayake Phase 1,MaxiChem,Ultimate,2324,2471,15,34,1128,3958
+4/8/2024,Katunayake Phase 1,MaxiChem,Endurance,1746,2357,58,16,1470,4856
+4/8/2024,Katunayake Phase 1,MaxiFlex,Ultra,1140,1694,72,170,758,3314
+4/8/2024,Katunayake Phase 2,MaxiDry,Zero,2514,2396,74,158,799,2064
+4/8/2024,Katunayake Phase 2,MaxiFlex,Zero,1913,1687,3,17,965,3724
+4/9/2024,Katunayake Phase 2,MaxiChem,Ultra,1924,2587,30,52,545,4897
+4/9/2024,Koggala,MaxiCut,Ultimate,2059,1549,29,166,948,3738
+4/9/2024,Katunayake Phase 1,MaxiCut,Endurance,882,2374,46,26,825,3564
+4/9/2024,Katunayake Phase 1,MaxiDry,Endurance,2425,2411,78,146,1118,2249
+4/10/2024,Katunayake Phase 1,MaxiDry,Ultimate,1739,2136,73,119,1346,4652
+4/10/2024,Wathupitiwala,MaxiFlex,Zero,2920,2134,9,102,662,3176
+4/10/2024,Katunayake Phase 1,MaxiChem,Ultimate,1169,1897,23,46,578,2235
+4/10/2024,Wathupitiwala,MaxiChem,Ultimate,2167,1640,19,70,1338,5942
+4/10/2024,Katunayake Phase 2,MaxiFlex,Endurance,2104,2153,6,142,1102,2294
+4/12/2024,Katunayake Phase 2,MaxiChem,Ultra,2387,1706,56,8,1316,3234
+4/12/2024,Katunayake Phase 1,MaxiDry,Endurance,1562,1628,8,6,1197,5718
+4/12/2024,Katunayake Phase 1,MaxiDry,Zero,1069,2728,13,0,1393,4213
+4/12/2024,Wathupitiwala,MaxiFlex,Zero,2365,1919,21,165,1173,3695
+4/13/2024,Wathupitiwala,MaxiFlex,Ultra,2848,2438,50,86,947,5435
+4/13/2024,Katunayake Phase 1,MaxiFlex,Endurance,1635,2652,45,107,780,4003
+4/14/2024,Koggala,MaxiDry,Ultimate,1683,2770,32,22,548,2285
+4/14/2024,Katunayake Phase 2,MaxiFlex,Ultra,1183,2295,44,125,1242,3676
+4/15/2024,Katunayake Phase 2,MaxiDry,Endurance,1326,2161,16,71,795,3008
+4/15/2024,Katunayake Phase 2,MaxiDry,Ultimate,1649,2472,79,71,1372,3283
+4/15/2024,Wathupitiwala,MaxiFlex,Endurance,2367,2483,7,135,777,2873
+4/16/2024,Koggala,MaxiDry,Zero,2492,2177,9,97,768,3132
+4/16/2024,Katunayake Phase 2,MaxiFlex,Zero,1395,1562,2,17,985,2769
+4/17/2024,Wathupitiwala,MaxiChem,Zero,2888,2129,10,60,1100,5455
+4/17/2024,Koggala,MaxiChem,Ultimate,2279,2582,22,22,1040,5242
+4/18/2024,Katunayake Phase 2,MaxiCut,Zero,1290,1985,66,82,520,4568
+4/18/2024,Katunayake Phase 2,MaxiDry,Zero,1100,1880,47,151,603,3958
+4/20/2024,Wathupitiwala,MaxiDry,Endurance,1830,1862,47,26,1100,2395
+4/20/2024,Katunayake Phase 2,MaxiCut,Ultimate,1799,2508,39,160,774,4462
+4/20/2024,Katunayake Phase 2,MaxiDry,Ultimate,882,2588,46,75,1224,3880
+4/20/2024,Katunayake Phase 1,MaxiCut,Endurance,1395,2740,19,35,1157,2253
+4/20/2024,Wathupitiwala,MaxiCut,Ultra,2893,2299,13,64,893,2401
+4/21/2024,Katunayake Phase 1,MaxiCut,Endurance,2103,2422,16,14,1462,5638
+4/21/2024,Wathupitiwala,MaxiDry,Endurance,903,1850,17,145,525,5251
+4/21/2024,Katunayake Phase 2,MaxiDry,Zero,2316,2291,61,176,1337,2893
+4/21/2024,Wathupitiwala,MaxiCut,Endurance,858,2215,55,156,910,4045
+4/22/2024,Katunayake Phase 2,MaxiCut,Ultimate,2821,1822,59,9,1109,5860
+4/22/2024,Koggala,MaxiFlex,Ultimate,2291,2348,24,117,616,3075
+4/22/2024,Koggala,MaxiCut,Ultimate,1174,1720,24,5,857,5872
+4/22/2024,Katunayake Phase 1,MaxiChem,Ultra,1158,1560,70,106,1396,2258
+4/22/2024,Wathupitiwala,MaxiDry,Ultra,2623,1539,76,157,849,4104
+4/22/2024,Wathupitiwala,MaxiFlex,Ultra,2192,2334,36,123,528,5125
+4/22/2024,Koggala,MaxiChem,Ultra,2328,2333,59,104,581,5734
+4/23/2024,Wathupitiwala,MaxiFlex,Ultimate,1539,2324,67,125,1368,4110
+4/23/2024,Wathupitiwala,MaxiFlex,Endurance,818,2036,42,97,1331,3636
+4/24/2024,Koggala,MaxiCut,Zero,2864,2588,57,74,506,3377
+4/25/2024,Katunayake Phase 2,MaxiCut,Ultra,2146,2000,3,44,1333,4914
+4/25/2024,Koggala,MaxiFlex,Ultimate,1099,2177,13,119,911,2828
+4/25/2024,Katunayake Phase 2,MaxiFlex,Ultra,2363,2755,23,34,738,5279
+4/26/2024,Koggala,MaxiCut,Ultimate,2587,2280,54,68,1157,3888
+4/26/2024,Katunayake Phase 1,MaxiDry,Endurance,2599,2425,21,118,1341,5936
+4/27/2024,Koggala,MaxiChem,Endurance,1934,2528,44,15,785,2055
+4/27/2024,Katunayake Phase 2,MaxiDry,Ultimate,2599,2725,68,105,905,5402
+4/27/2024,Koggala,MaxiFlex,Zero,2326,1849,34,47,1221,3813
+4/27/2024,Katunayake Phase 1,MaxiDry,Ultimate,2275,2762,33,169,1077,4114
+4/28/2024,Katunayake Phase 1,MaxiFlex,Zero,2266,2284,67,13,1424,5575
+4/28/2024,Koggala,MaxiFlex,Ultra,2812,2551,20,90,703,3397
+4/29/2024,Katunayake Phase 2,MaxiDry,Ultra,1803,1738,11,147,790,5675
+4/29/2024,Koggala,MaxiFlex,Zero,2264,2375,50,118,1333,2520
+4/30/2024,Wathupitiwala,MaxiFlex,Zero,1362,1556,1,153,1125,2213
+4/30/2024,Katunayake Phase 2,MaxiFlex,Ultra,2615,2714,62,126,1188,4886
+5/1/2024,Wathupitiwala,MaxiCut,Ultimate,958,2760,70,122,1058,2815
+5/1/2024,Wathupitiwala,MaxiChem,Endurance,1432,2441,49,144,566,4602
+5/1/2024,Koggala,MaxiChem,Endurance,2016,2565,59,145,1453,3304
+5/1/2024,Wathupitiwala,MaxiDry,Endurance,953,2271,17,131,917,5614
+5/1/2024,Katunayake Phase 1,MaxiDry,Ultimate,1263,2318,74,126,1181,5807
+5/1/2024,Katunayake Phase 1,MaxiChem,Ultra,2346,1848,42,73,1409,3790
+5/2/2024,Katunayake Phase 2,MaxiChem,Zero,2250,2218,47,113,1421,3553
+5/3/2024,Wathupitiwala,MaxiCut,Zero,2448,2082,30,165,1237,5703
+5/3/2024,Koggala,MaxiFlex,Ultra,2750,1512,66,165,1175,3092
+5/4/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2113,2332,50,18,911,2394
+5/5/2024,Wathupitiwala,MaxiFlex,Zero,2429,2525,68,52,670,3372
+5/5/2024,Wathupitiwala,MaxiFlex,Zero,1620,2386,70,29,1037,4659
+5/5/2024,Wathupitiwala,MaxiChem,Zero,1227,2454,59,3,1064,4765
+5/5/2024,Katunayake Phase 1,MaxiChem,Ultra,2435,1595,40,55,680,5764
+5/5/2024,Katunayake Phase 2,MaxiDry,Zero,2070,2280,79,143,836,5293
+5/5/2024,Koggala,MaxiFlex,Zero,1792,2765,1,170,614,5499
+5/6/2024,Koggala,MaxiChem,Ultimate,1888,2182,19,47,870,3649
+5/6/2024,Koggala,MaxiFlex,Ultimate,2655,2127,9,9,1164,4800
+5/6/2024,Koggala,MaxiFlex,Endurance,2626,1865,27,16,1428,5275
+5/7/2024,Koggala,MaxiFlex,Ultimate,2549,1613,59,141,1329,5567
+5/7/2024,Katunayake Phase 1,MaxiDry,Ultimate,2972,2437,13,61,678,5289
+5/7/2024,Wathupitiwala,MaxiChem,Ultra,1066,2392,4,176,914,4681
+5/7/2024,Katunayake Phase 2,MaxiCut,Ultra,2642,2461,11,79,1083,5039
+5/8/2024,Katunayake Phase 2,MaxiChem,Endurance,2969,1553,21,16,502,5454
+5/8/2024,Wathupitiwala,MaxiChem,Zero,1666,2473,69,113,583,4033
+5/8/2024,Wathupitiwala,MaxiDry,Endurance,1980,1938,56,121,1193,2511
+5/9/2024,Katunayake Phase 1,MaxiFlex,Zero,1979,2450,46,125,1180,4233
+5/9/2024,Katunayake Phase 2,MaxiCut,Zero,2203,2758,79,40,1242,5430
+5/10/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1561,1883,77,156,1204,5736
+5/10/2024,Koggala,MaxiCut,Ultra,1779,2487,29,31,915,3357
+5/10/2024,Katunayake Phase 2,MaxiCut,Ultimate,1494,1782,58,70,1491,5500
+5/10/2024,Wathupitiwala,MaxiFlex,Endurance,2372,2257,8,107,616,3228
+5/11/2024,Katunayake Phase 2,MaxiDry,Ultra,1685,1999,62,142,622,3489
+5/12/2024,Wathupitiwala,MaxiFlex,Zero,1168,1569,8,77,1489,2089
+5/12/2024,Katunayake Phase 1,MaxiDry,Zero,2334,1959,23,42,1141,3415
+5/12/2024,Wathupitiwala,MaxiCut,Zero,1485,2257,14,75,538,4220
+5/12/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2141,1956,34,17,866,3764
+5/12/2024,Katunayake Phase 2,MaxiFlex,Endurance,2711,2107,38,94,523,4737
+5/13/2024,Wathupitiwala,MaxiDry,Endurance,1671,2694,74,27,508,2622
+5/13/2024,Koggala,MaxiCut,Endurance,2127,1952,21,22,528,5117
+5/13/2024,Koggala,MaxiChem,Zero,1907,1924,38,108,1141,2999
+5/14/2024,Wathupitiwala,MaxiChem,Endurance,2125,2650,18,122,1469,2818
+5/14/2024,Wathupitiwala,MaxiChem,Zero,1940,2033,12,160,729,4861
+5/14/2024,Wathupitiwala,MaxiChem,Zero,2493,2245,5,105,1404,4686
+5/15/2024,Katunayake Phase 2,MaxiDry,Ultimate,2075,2224,61,142,1453,2751
+5/15/2024,Katunayake Phase 2,MaxiDry,Ultimate,2403,2362,54,97,611,4989
+5/15/2024,Wathupitiwala,MaxiCut,Ultra,2247,2133,62,124,1114,3560
+5/16/2024,Katunayake Phase 2,MaxiCut,Zero,2398,2501,78,37,828,2843
+5/16/2024,Katunayake Phase 1,MaxiCut,Zero,1186,1693,39,33,873,3328
+5/17/2024,Katunayake Phase 2,MaxiChem,Zero,842,2374,41,29,990,2456
+5/18/2024,Katunayake Phase 2,MaxiFlex,Ultimate,2114,1614,1,51,512,3656
+5/18/2024,Wathupitiwala,MaxiFlex,Endurance,1541,2225,33,61,1341,4070
+5/19/2024,Koggala,MaxiChem,Ultra,867,2092,17,17,601,5761
+5/19/2024,Katunayake Phase 2,MaxiCut,Endurance,2517,2629,72,139,1430,3963
+5/20/2024,Katunayake Phase 1,MaxiDry,Zero,807,1655,47,103,605,2712
+5/20/2024,Wathupitiwala,MaxiFlex,Endurance,1916,2198,77,31,1013,3214
+5/21/2024,Wathupitiwala,MaxiChem,Endurance,1244,2348,65,107,850,2889
+5/21/2024,Koggala,MaxiCut,Ultra,2892,2678,71,161,1303,5719
+5/22/2024,Koggala,MaxiFlex,Ultimate,2930,2193,58,43,583,3436
+5/22/2024,Koggala,MaxiCut,Zero,1905,2788,48,170,1219,5681
+5/22/2024,Wathupitiwala,MaxiDry,Zero,1787,2028,56,57,963,4931
+5/23/2024,Katunayake Phase 1,MaxiDry,Ultra,2700,2516,79,142,1125,5490
+5/23/2024,Katunayake Phase 1,MaxiCut,Endurance,2289,1589,29,120,1146,3174
+5/23/2024,Wathupitiwala,MaxiFlex,Zero,2352,2478,7,52,1191,4822
+5/23/2024,Wathupitiwala,MaxiDry,Endurance,1891,2595,7,153,1413,3897
+5/23/2024,Koggala,MaxiChem,Ultra,1596,1885,79,148,941,4063
+5/23/2024,Koggala,MaxiCut,Zero,1924,1964,23,97,711,4269
+5/23/2024,Koggala,MaxiFlex,Ultra,2263,2734,23,175,952,4778
+5/24/2024,Katunayake Phase 1,MaxiCut,Endurance,2539,2241,78,34,1313,3991
+5/24/2024,Katunayake Phase 1,MaxiDry,Ultimate,1204,1992,76,120,551,2560
+5/24/2024,Katunayake Phase 1,MaxiChem,Ultra,2234,2411,44,157,629,5977
+5/24/2024,Katunayake Phase 1,MaxiDry,Ultra,2071,2250,74,22,598,5883
+5/24/2024,Wathupitiwala,MaxiCut,Ultra,1156,2024,27,39,1013,3045
+5/25/2024,Wathupitiwala,MaxiCut,Endurance,2746,1921,0,1,835,4840
+5/25/2024,Koggala,MaxiCut,Zero,1891,1644,4,162,1445,4735
+5/25/2024,Katunayake Phase 2,MaxiFlex,Zero,1380,2767,76,173,973,5080
+5/26/2024,Katunayake Phase 2,MaxiChem,Zero,1898,2444,44,124,557,2845
+5/26/2024,Koggala,MaxiCut,Ultra,2377,2290,68,72,610,5205
+5/26/2024,Katunayake Phase 1,MaxiCut,Zero,1196,2282,11,128,1035,4321
+5/26/2024,Katunayake Phase 2,MaxiFlex,Zero,2837,2490,23,144,1404,2343
+5/26/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1073,1807,59,70,581,4756
+5/26/2024,Katunayake Phase 2,MaxiFlex,Ultra,2410,1526,45,128,735,5258
+5/27/2024,Katunayake Phase 1,MaxiFlex,Endurance,1162,2398,20,56,1075,3876
+5/27/2024,Koggala,MaxiDry,Endurance,2922,2424,14,109,1059,5779
+5/27/2024,Koggala,MaxiDry,Ultimate,986,2221,19,152,568,3737
+5/28/2024,Wathupitiwala,MaxiChem,Zero,1466,2703,64,111,642,4202
+5/29/2024,Wathupitiwala,MaxiChem,Zero,2038,2587,36,5,931,3726
+5/29/2024,Katunayake Phase 1,MaxiCut,Ultra,2071,2717,35,159,1241,5727
+5/29/2024,Katunayake Phase 1,MaxiCut,Endurance,2459,2730,24,160,1462,5839
+5/30/2024,Katunayake Phase 2,MaxiDry,Endurance,2372,2115,35,49,528,2591
+5/30/2024,Katunayake Phase 1,MaxiFlex,Ultra,1378,1518,8,155,699,2540
+5/30/2024,Koggala,MaxiCut,Ultimate,2859,2330,50,109,832,5582
+5/30/2024,Koggala,MaxiCut,Zero,2655,1702,22,77,1342,2625
+5/30/2024,Koggala,MaxiFlex,Endurance,1260,2655,44,4,1180,3313
+5/31/2024,Katunayake Phase 2,MaxiCut,Ultra,2902,2794,27,145,527,4523
+5/31/2024,Koggala,MaxiDry,Zero,2036,2231,26,57,1149,5382
+5/31/2024,Wathupitiwala,MaxiChem,Ultra,961,2067,18,50,770,3930
+5/31/2024,Katunayake Phase 2,MaxiCut,Ultimate,2098,1587,46,58,856,2505
+5/31/2024,Katunayake Phase 2,MaxiFlex,Ultra,1870,1870,33,163,709,4743
+5/31/2024,Wathupitiwala,MaxiFlex,Zero,1140,1561,77,131,946,3089
+6/1/2024,Koggala,MaxiChem,Zero,1934,2402,53,89,550,3124
+6/1/2024,Katunayake Phase 2,MaxiChem,Endurance,2297,2500,11,116,1243,4165
+6/2/2024,Koggala,MaxiCut,Zero,1776,2533,54,83,1484,2823
+6/2/2024,Katunayake Phase 2,MaxiDry,Ultra,1468,2174,20,16,1145,3531
+6/2/2024,Katunayake Phase 2,MaxiDry,Zero,1034,2757,7,73,867,4694
+6/3/2024,Katunayake Phase 2,MaxiCut,Zero,824,1573,55,167,1458,5690
+6/3/2024,Koggala,MaxiCut,Endurance,1250,2720,12,128,1201,3163
+6/4/2024,Katunayake Phase 2,MaxiCut,Ultimate,2724,1606,27,3,1373,5667
+6/5/2024,Wathupitiwala,MaxiFlex,Ultimate,1061,2257,20,109,938,2940
+6/6/2024,Katunayake Phase 2,MaxiChem,Ultra,1776,2189,21,54,1001,4665
+6/6/2024,Katunayake Phase 1,MaxiFlex,Zero,1153,2304,29,105,782,4011
+6/6/2024,Wathupitiwala,MaxiChem,Ultimate,881,1957,69,133,756,2136
+6/8/2024,Katunayake Phase 2,MaxiDry,Ultra,2476,2435,25,76,1392,5175
+6/8/2024,Wathupitiwala,MaxiCut,Ultra,848,2324,65,30,1181,5298
+6/8/2024,Wathupitiwala,MaxiFlex,Zero,1164,2701,66,100,565,5055
+6/8/2024,Wathupitiwala,MaxiDry,Ultra,2033,2251,66,20,1395,3736
+6/8/2024,Katunayake Phase 1,MaxiFlex,Zero,1996,2616,71,133,706,4004
+6/8/2024,Wathupitiwala,MaxiFlex,Ultimate,1526,1915,65,22,1156,3624
+6/8/2024,Katunayake Phase 2,MaxiDry,Ultimate,2391,2060,11,154,688,5734
+6/9/2024,Wathupitiwala,MaxiCut,Ultimate,2524,1665,42,67,1177,5850
+6/9/2024,Wathupitiwala,MaxiChem,Ultimate,2107,1703,16,81,1080,3144
+6/9/2024,Katunayake Phase 2,MaxiDry,Ultimate,2356,1694,15,119,1170,2436
+6/9/2024,Wathupitiwala,MaxiFlex,Ultimate,1733,2561,24,86,1008,4905
+6/10/2024,Katunayake Phase 2,MaxiCut,Ultimate,2383,1651,33,155,1496,4432
+6/10/2024,Katunayake Phase 2,MaxiCut,Ultra,2373,1575,35,82,1166,5677
+6/11/2024,Katunayake Phase 1,MaxiChem,Zero,2584,2386,78,173,1008,4510
+6/11/2024,Katunayake Phase 1,MaxiCut,Ultimate,2576,2237,70,129,784,2233
+6/11/2024,Katunayake Phase 1,MaxiChem,Ultra,1575,2149,29,151,1493,2745
+6/11/2024,Wathupitiwala,MaxiCut,Ultimate,2675,2173,15,164,1324,3049
+6/12/2024,Wathupitiwala,MaxiFlex,Ultra,2505,2276,5,1,954,2737
+6/12/2024,Katunayake Phase 2,MaxiChem,Endurance,2572,1638,45,35,1031,2763
+6/12/2024,Katunayake Phase 2,MaxiChem,Zero,1428,2425,75,67,1360,3575
+6/13/2024,Wathupitiwala,MaxiFlex,Zero,1105,2422,61,110,1075,4242
+6/13/2024,Koggala,MaxiChem,Endurance,1379,1786,24,109,1453,3741
+6/13/2024,Katunayake Phase 2,MaxiDry,Ultimate,1904,2017,42,168,1304,3798
+6/14/2024,Katunayake Phase 1,MaxiChem,Ultra,2956,2447,3,101,1115,4687
+6/15/2024,Koggala,MaxiFlex,Ultra,1293,1551,47,69,1222,4553
+6/15/2024,Wathupitiwala,MaxiDry,Ultra,2972,2581,67,164,890,5690
+6/16/2024,Katunayake Phase 1,MaxiChem,Zero,1292,2599,40,14,1255,2323
+6/16/2024,Katunayake Phase 2,MaxiChem,Ultimate,1888,2609,8,56,798,5793
+6/17/2024,Katunayake Phase 1,MaxiChem,Endurance,1798,1839,30,176,1469,5097
+6/18/2024,Koggala,MaxiFlex,Endurance,2493,2442,56,47,1004,3101
+6/18/2024,Wathupitiwala,MaxiCut,Endurance,1393,2616,15,25,1249,4862
+6/18/2024,Koggala,MaxiChem,Zero,2224,2390,61,24,1300,3356
+6/18/2024,Katunayake Phase 1,MaxiChem,Endurance,1620,1954,6,170,1333,3428
+6/18/2024,Koggala,MaxiChem,Zero,1000,2150,10,123,801,2387
+6/18/2024,Katunayake Phase 1,MaxiFlex,Zero,1419,2700,35,140,675,5058
+6/19/2024,Katunayake Phase 1,MaxiCut,Ultimate,1319,1670,60,145,1420,2331
+6/20/2024,Wathupitiwala,MaxiCut,Ultimate,2180,1791,66,2,1331,2059
+6/20/2024,Wathupitiwala,MaxiCut,Ultra,1478,2585,31,14,1159,4636
+6/20/2024,Katunayake Phase 2,MaxiFlex,Ultra,2768,1829,18,16,1387,4379
+6/20/2024,Katunayake Phase 2,MaxiDry,Endurance,2514,1979,65,156,622,5108
+6/21/2024,Wathupitiwala,MaxiChem,Ultimate,1148,2348,52,109,528,3150
+6/21/2024,Koggala,MaxiDry,Zero,1709,2537,5,99,893,4971
+6/21/2024,Wathupitiwala,MaxiDry,Zero,1012,2036,24,123,1080,3034
+6/21/2024,Wathupitiwala,MaxiDry,Ultra,1319,2752,23,67,1005,5329
+6/21/2024,Katunayake Phase 1,MaxiCut,Ultimate,1669,1787,1,0,1219,2038
+6/21/2024,Wathupitiwala,MaxiChem,Ultra,1996,2127,13,102,613,2748
+6/22/2024,Koggala,MaxiCut,Zero,2341,1886,25,72,600,3097
+6/22/2024,Wathupitiwala,MaxiDry,Ultra,2109,1637,25,77,1128,2414
+6/23/2024,Katunayake Phase 2,MaxiChem,Ultra,867,2302,75,145,1099,2197
+6/24/2024,Wathupitiwala,MaxiFlex,Ultimate,2508,2107,28,130,613,5386
+6/24/2024,Wathupitiwala,MaxiFlex,Endurance,2567,1710,54,80,763,2270
+6/25/2024,Wathupitiwala,MaxiChem,Ultra,980,1557,16,89,1297,5184
+6/25/2024,Katunayake Phase 2,MaxiChem,Zero,1011,2709,37,129,1190,2114
+6/25/2024,Katunayake Phase 2,MaxiDry,Endurance,2559,2029,54,83,997,5163
+6/25/2024,Koggala,MaxiFlex,Zero,1315,2541,28,41,1227,3001
+6/26/2024,Katunayake Phase 2,MaxiDry,Zero,2551,2583,17,37,1260,5541
+6/26/2024,Wathupitiwala,MaxiChem,Ultimate,1746,2005,64,8,1497,3301
+6/27/2024,Katunayake Phase 2,MaxiCut,Ultimate,2156,2355,43,177,1338,5175
+6/27/2024,Katunayake Phase 2,MaxiChem,Ultra,1851,2572,32,9,1204,4163
+6/28/2024,Wathupitiwala,MaxiChem,Ultimate,2512,1928,23,58,643,4029
+6/28/2024,Katunayake Phase 1,MaxiDry,Zero,1691,2405,21,86,1010,2757
+6/28/2024,Koggala,MaxiFlex,Ultimate,2901,1962,49,58,1397,2115
+6/28/2024,Koggala,MaxiFlex,Ultimate,2231,1581,1,134,799,3564
+6/28/2024,Wathupitiwala,MaxiDry,Endurance,2388,1905,53,100,724,2934
+6/29/2024,Katunayake Phase 2,MaxiCut,Endurance,915,2416,75,77,707,5538
+6/29/2024,Koggala,MaxiDry,Ultimate,1872,2714,8,28,1111,3327
+6/30/2024,Katunayake Phase 1,MaxiChem,Ultra,1596,2796,8,25,1040,5845
+7/1/2024,Koggala,MaxiCut,Ultra,1106,1539,21,171,611,5715
+7/1/2024,Katunayake Phase 1,MaxiChem,Zero,2306,2072,28,96,1218,2283
+7/2/2024,Katunayake Phase 2,MaxiCut,Ultra,2337,2048,49,107,1422,2743
+7/2/2024,Koggala,MaxiChem,Zero,2242,1816,9,35,1422,5559
+7/2/2024,Katunayake Phase 1,MaxiFlex,Endurance,2707,2635,12,48,754,4280
+7/3/2024,Katunayake Phase 2,MaxiChem,Endurance,1322,2130,49,135,1460,2653
+7/4/2024,Katunayake Phase 2,MaxiCut,Ultra,1508,1772,25,163,1484,2151
+7/4/2024,Wathupitiwala,MaxiDry,Ultimate,1836,2705,25,50,592,3737
+7/4/2024,Katunayake Phase 1,MaxiChem,Zero,2523,1719,77,89,1311,2209
+7/5/2024,Koggala,MaxiFlex,Zero,2675,2667,9,153,894,4303
+7/5/2024,Katunayake Phase 1,MaxiDry,Zero,1947,1726,2,88,806,5806
+7/5/2024,Koggala,MaxiDry,Endurance,2689,1705,39,89,1013,5350
+7/5/2024,Katunayake Phase 1,MaxiDry,Ultimate,2700,2615,56,40,1064,2612
+7/5/2024,Wathupitiwala,MaxiFlex,Zero,2867,1505,55,166,549,5452
+7/6/2024,Katunayake Phase 2,MaxiFlex,Ultra,2994,2007,38,120,648,4907
+7/6/2024,Katunayake Phase 1,MaxiDry,Endurance,2736,2541,18,37,866,3412
+7/6/2024,Katunayake Phase 2,MaxiCut,Ultimate,2562,2462,63,38,503,2282
+7/7/2024,Katunayake Phase 1,MaxiCut,Endurance,2795,2738,3,120,501,3857
+7/7/2024,Koggala,MaxiFlex,Ultra,1080,2662,59,126,813,3238
+7/8/2024,Wathupitiwala,MaxiChem,Ultra,2351,2178,48,87,500,3485
+7/8/2024,Koggala,MaxiFlex,Endurance,2229,2152,73,156,1269,3400
+7/8/2024,Wathupitiwala,MaxiFlex,Ultimate,2750,2417,42,47,1113,5554
+7/8/2024,Katunayake Phase 2,MaxiChem,Zero,2921,1997,62,96,1428,3892
+7/8/2024,Katunayake Phase 2,MaxiFlex,Ultimate,2089,1638,46,118,551,2803
+7/8/2024,Koggala,MaxiCut,Zero,2531,1802,1,78,730,2378
+7/9/2024,Koggala,MaxiFlex,Ultra,2873,1760,7,23,1313,5998
+7/9/2024,Koggala,MaxiFlex,Zero,1836,2302,18,62,937,3258
+7/9/2024,Wathupitiwala,MaxiFlex,Endurance,2436,1737,75,8,1495,5829
+7/10/2024,Katunayake Phase 1,MaxiCut,Ultimate,1544,1645,55,151,945,4423
+7/10/2024,Katunayake Phase 1,MaxiDry,Ultra,1197,2433,57,61,1062,5394
+7/10/2024,Koggala,MaxiDry,Endurance,2497,2612,24,174,1143,4686
+7/10/2024,Katunayake Phase 1,MaxiFlex,Ultra,1270,1587,0,131,703,2769
+7/10/2024,Katunayake Phase 1,MaxiFlex,Endurance,1351,2113,29,62,591,4722
+7/10/2024,Katunayake Phase 1,MaxiFlex,Endurance,2746,2456,57,9,760,2337
+7/10/2024,Katunayake Phase 2,MaxiChem,Zero,1480,2769,25,171,1316,2021
+7/12/2024,Koggala,MaxiChem,Ultimate,2951,2730,26,153,625,4273
+7/12/2024,Katunayake Phase 2,MaxiCut,Ultra,2373,2527,42,165,796,5450
+7/12/2024,Katunayake Phase 2,MaxiFlex,Endurance,1662,2778,5,51,558,2283
+7/13/2024,Katunayake Phase 2,MaxiDry,Zero,1112,1942,54,94,1491,3568
+7/13/2024,Katunayake Phase 1,MaxiCut,Endurance,1174,2369,24,56,526,3705
+7/13/2024,Wathupitiwala,MaxiFlex,Endurance,2689,2593,34,75,688,2766
+7/14/2024,Wathupitiwala,MaxiDry,Zero,1459,2279,25,14,1438,2559
+7/14/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1340,2234,58,56,1037,4375
+7/15/2024,Katunayake Phase 2,MaxiDry,Endurance,2787,2108,39,47,970,4286
+7/15/2024,Katunayake Phase 2,MaxiCut,Endurance,2381,2638,50,75,1056,5935
+7/16/2024,Wathupitiwala,MaxiDry,Zero,2215,2306,50,24,686,4064
+7/16/2024,Katunayake Phase 1,MaxiDry,Ultimate,1632,2404,39,27,1358,4493
+7/16/2024,Koggala,MaxiCut,Endurance,842,2257,78,17,1131,5928
+7/16/2024,Katunayake Phase 2,MaxiDry,Ultimate,2501,2059,74,156,665,2977
+7/17/2024,Wathupitiwala,MaxiCut,Endurance,2641,2303,77,95,681,2858
+7/19/2024,Wathupitiwala,MaxiFlex,Ultimate,1680,1646,33,60,852,2772
+7/19/2024,Katunayake Phase 2,MaxiCut,Endurance,1261,1691,17,104,1304,3325
+7/19/2024,Katunayake Phase 1,MaxiCut,Zero,1854,2070,1,116,1487,2994
+7/20/2024,Katunayake Phase 1,MaxiDry,Endurance,2611,1970,27,62,761,5245
+7/20/2024,Katunayake Phase 1,MaxiFlex,Zero,1668,1636,0,142,530,2906
+7/20/2024,Katunayake Phase 1,MaxiChem,Ultra,1418,1827,66,84,1258,3959
+7/20/2024,Koggala,MaxiFlex,Endurance,1882,2025,2,145,569,2165
+7/21/2024,Katunayake Phase 2,MaxiChem,Zero,2811,2647,72,126,992,5814
+7/21/2024,Wathupitiwala,MaxiCut,Ultra,1987,2418,79,67,792,4738
+7/21/2024,Koggala,MaxiCut,Ultra,1400,2064,22,74,1181,4547
+7/22/2024,Katunayake Phase 2,MaxiChem,Zero,2546,1775,28,1,977,4418
+7/23/2024,Katunayake Phase 2,MaxiChem,Endurance,1109,2301,15,48,557,3469
+7/23/2024,Katunayake Phase 1,MaxiChem,Ultra,1701,1691,70,165,828,4711
+7/24/2024,Koggala,MaxiDry,Ultra,1779,1987,76,64,855,5978
+7/24/2024,Wathupitiwala,MaxiCut,Zero,1776,1636,62,178,809,2392
+7/25/2024,Katunayake Phase 2,MaxiChem,Zero,1577,2273,74,19,1216,4384
+7/25/2024,Katunayake Phase 1,MaxiDry,Ultimate,1206,1639,14,99,907,5306
+7/25/2024,Katunayake Phase 1,MaxiCut,Endurance,1196,2331,36,95,1211,4515
+7/26/2024,Koggala,MaxiCut,Ultra,964,2337,42,91,1459,2236
+7/26/2024,Katunayake Phase 2,MaxiFlex,Ultimate,2315,2568,36,97,679,2538
+7/26/2024,Katunayake Phase 1,MaxiDry,Ultra,2239,2235,20,176,622,4451
+7/30/2024,Koggala,MaxiCut,Ultimate,2979,1998,78,3,1019,2037
+7/30/2024,Katunayake Phase 1,MaxiCut,Endurance,1409,1918,32,78,777,5403
+7/30/2024,Katunayake Phase 2,MaxiCut,Ultra,1289,2123,63,177,1002,4208
+7/31/2024,Wathupitiwala,MaxiCut,Ultra,2976,1978,42,77,1131,4282
+7/31/2024,Katunayake Phase 1,MaxiFlex,Ultra,1378,1994,51,41,1088,2616
+8/1/2024,Katunayake Phase 1,MaxiChem,Zero,1117,2501,69,22,1229,4308
+8/1/2024,Katunayake Phase 2,MaxiFlex,Ultra,2337,1571,74,174,1187,5309
+8/1/2024,Katunayake Phase 2,MaxiChem,Ultimate,1160,2193,44,54,781,2421
+8/2/2024,Katunayake Phase 2,MaxiCut,Endurance,2615,1985,17,109,714,5971
+8/2/2024,Koggala,MaxiChem,Ultra,2278,1956,15,21,854,5594
+8/2/2024,Katunayake Phase 2,MaxiChem,Ultimate,2550,2737,72,3,1055,3906
+8/2/2024,Wathupitiwala,MaxiFlex,Ultra,2480,2439,60,11,1338,5069
+8/2/2024,Katunayake Phase 1,MaxiCut,Endurance,2852,2219,40,107,1321,2792
+8/3/2024,Katunayake Phase 1,MaxiCut,Ultra,2762,2768,50,99,1397,3159
+8/3/2024,Wathupitiwala,MaxiCut,Ultimate,1401,2457,51,99,672,2824
+8/4/2024,Katunayake Phase 1,MaxiChem,Endurance,2806,2437,58,159,796,3892
+8/4/2024,Katunayake Phase 2,MaxiCut,Zero,2180,2751,57,131,1014,3220
+8/4/2024,Katunayake Phase 1,MaxiCut,Ultra,2592,2145,45,121,973,5604
+8/4/2024,Katunayake Phase 2,MaxiFlex,Ultra,1024,2480,68,86,535,3387
+8/4/2024,Katunayake Phase 2,MaxiCut,Ultimate,2049,1943,70,12,824,2834
+8/4/2024,Wathupitiwala,MaxiChem,Endurance,918,1680,21,30,1090,3305
+8/5/2024,Katunayake Phase 2,MaxiChem,Zero,2475,1879,15,7,604,3367
+8/5/2024,Katunayake Phase 1,MaxiDry,Endurance,806,2779,65,61,1291,4513
+8/5/2024,Koggala,MaxiFlex,Endurance,1655,1738,49,45,1373,2949
+8/5/2024,Katunayake Phase 1,MaxiChem,Ultimate,1619,1586,68,127,1345,2672
+8/5/2024,Wathupitiwala,MaxiCut,Endurance,1907,2396,15,130,571,2667
+8/7/2024,Katunayake Phase 1,MaxiFlex,Ultra,1294,2386,12,158,573,5841
+8/7/2024,Katunayake Phase 2,MaxiFlex,Endurance,2946,1923,22,52,1207,3711
+8/7/2024,Wathupitiwala,MaxiCut,Zero,2772,2072,28,91,1155,3817
+8/7/2024,Katunayake Phase 2,MaxiCut,Ultra,1864,2073,36,96,963,4445
+8/7/2024,Katunayake Phase 2,MaxiFlex,Ultimate,1130,2071,1,152,628,5770
+8/7/2024,Koggala,MaxiFlex,Ultimate,1673,2321,20,92,1311,3159
+8/7/2024,Katunayake Phase 1,MaxiChem,Endurance,1230,2787,26,50,1262,3181
+8/8/2024,Katunayake Phase 1,MaxiFlex,Zero,2643,1905,21,155,1101,3907
+8/9/2024,Wathupitiwala,MaxiCut,Ultra,1904,1959,30,146,1334,5063
+8/9/2024,Katunayake Phase 2,MaxiCut,Endurance,1823,1993,16,7,715,5959
+8/9/2024,Koggala,MaxiCut,Ultimate,1932,2626,18,104,940,2507
+8/10/2024,Katunayake Phase 2,MaxiFlex,Endurance,1233,2376,18,139,1175,2871
+8/10/2024,Katunayake Phase 1,MaxiChem,Zero,925,2758,52,48,716,2989
+8/10/2024,Koggala,MaxiCut,Ultimate,1745,2720,13,157,1105,4838
+8/10/2024,Koggala,MaxiCut,Zero,2392,1552,76,103,1114,3064
+8/10/2024,Katunayake Phase 2,MaxiCut,Zero,2278,2427,74,134,957,5095
+8/11/2024,Katunayake Phase 2,MaxiChem,Ultra,1662,2741,48,169,1196,3824
+8/11/2024,Katunayake Phase 2,MaxiChem,Ultra,2841,2645,56,169,874,4205
+8/11/2024,Koggala,MaxiCut,Ultimate,1519,2348,8,71,687,4100
+8/11/2024,Katunayake Phase 2,MaxiFlex,Ultimate,1114,1571,53,50,819,5534
+8/12/2024,Katunayake Phase 2,MaxiFlex,Ultra,1189,1875,15,41,1325,5870
+8/12/2024,Katunayake Phase 2,MaxiCut,Ultra,1067,2215,74,168,977,2515
+8/12/2024,Koggala,MaxiFlex,Ultra,1709,2441,52,77,788,4878
+8/12/2024,Koggala,MaxiCut,Ultra,1941,2118,26,50,591,3810
+8/13/2024,Koggala,MaxiCut,Endurance,2164,2231,78,123,725,4277
+8/13/2024,Wathupitiwala,MaxiCut,Zero,1964,1648,15,67,1215,2842
+8/13/2024,Wathupitiwala,MaxiDry,Endurance,2994,1729,38,45,888,2495
+8/14/2024,Wathupitiwala,MaxiFlex,Endurance,1280,2070,62,28,1284,3231
+8/14/2024,Wathupitiwala,MaxiCut,Zero,2429,1916,54,32,759,3823
+8/14/2024,Katunayake Phase 1,MaxiDry,Ultra,2600,2445,56,171,1393,5861
+8/14/2024,Koggala,MaxiDry,Ultimate,2782,1655,43,154,1095,2992
+8/14/2024,Katunayake Phase 2,MaxiFlex,Endurance,2244,2187,56,160,775,4983
+8/15/2024,Wathupitiwala,MaxiDry,Endurance,2838,2445,22,162,1364,2234
+8/15/2024,Katunayake Phase 1,MaxiCut,Ultimate,1616,2573,2,108,1152,3631
+8/16/2024,Katunayake Phase 2,MaxiCut,Ultra,1601,2157,24,132,1150,3939
+8/16/2024,Koggala,MaxiFlex,Ultimate,1617,2485,6,107,1098,3681
+8/16/2024,Wathupitiwala,MaxiCut,Zero,1443,2357,14,111,533,3341
+8/16/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1779,1883,18,165,834,2509
+8/16/2024,Wathupitiwala,MaxiDry,Ultra,2201,2655,3,51,1064,4902
+8/17/2024,Katunayake Phase 1,MaxiDry,Ultimate,1843,2740,44,98,548,4320
+8/17/2024,Koggala,MaxiFlex,Zero,2850,2729,11,150,1473,5610
+8/18/2024,Katunayake Phase 2,MaxiFlex,Zero,2796,2398,64,37,548,3550
+8/18/2024,Wathupitiwala,MaxiFlex,Endurance,818,2792,41,139,1308,4247
+8/18/2024,Katunayake Phase 2,MaxiCut,Ultimate,1500,1705,53,128,767,3346
+8/18/2024,Koggala,MaxiFlex,Ultimate,2752,2320,30,83,1237,4063
+8/18/2024,Katunayake Phase 2,MaxiDry,Ultimate,1977,1883,0,11,745,4908
+8/20/2024,Katunayake Phase 1,MaxiDry,Ultimate,2846,1752,32,70,1447,3863
+8/20/2024,Katunayake Phase 2,MaxiDry,Zero,2202,1870,15,81,663,3311
+8/20/2024,Katunayake Phase 2,MaxiDry,Ultimate,1660,2567,18,100,1444,4823
+8/20/2024,Katunayake Phase 1,MaxiDry,Ultimate,849,2114,54,174,1027,4287
+8/20/2024,Katunayake Phase 2,MaxiChem,Zero,1570,2157,3,78,632,2168
+8/20/2024,Katunayake Phase 1,MaxiFlex,Endurance,1927,1686,34,93,608,3939
+8/20/2024,Koggala,MaxiChem,Ultimate,1022,2184,15,42,1187,4521
+8/20/2024,Katunayake Phase 2,MaxiCut,Ultra,2272,1543,58,155,954,2584
+8/21/2024,Katunayake Phase 1,MaxiCut,Zero,2798,1684,11,70,978,2452
+8/22/2024,Katunayake Phase 2,MaxiDry,Zero,2389,2107,23,81,1096,3613
+8/22/2024,Wathupitiwala,MaxiChem,Endurance,1991,1637,55,62,775,2656
+8/23/2024,Koggala,MaxiFlex,Ultra,975,2664,60,108,1194,2223
+8/23/2024,Katunayake Phase 1,MaxiDry,Zero,2552,2686,38,76,1066,2779
+8/23/2024,Wathupitiwala,MaxiFlex,Ultimate,1064,2213,74,112,1156,5670
+8/24/2024,Koggala,MaxiCut,Zero,1906,1654,3,105,581,5083
+8/24/2024,Katunayake Phase 1,MaxiChem,Ultimate,993,2770,28,30,565,4786
+8/24/2024,Koggala,MaxiChem,Ultimate,2950,1692,34,128,1445,3521
+8/25/2024,Wathupitiwala,MaxiChem,Endurance,2237,1525,58,167,1422,5548
+8/25/2024,Wathupitiwala,MaxiFlex,Ultra,1332,1865,27,72,1248,5397
+8/25/2024,Koggala,MaxiChem,Ultimate,1275,2643,24,48,1175,5868
+8/26/2024,Katunayake Phase 1,MaxiChem,Endurance,2862,2211,9,126,687,5474
+8/26/2024,Koggala,MaxiFlex,Zero,2542,2485,8,131,571,4067
+8/26/2024,Katunayake Phase 2,MaxiChem,Ultimate,1368,1904,76,179,632,3503
+8/26/2024,Katunayake Phase 1,MaxiCut,Endurance,1053,1676,19,166,752,4491
+8/26/2024,Koggala,MaxiChem,Zero,936,2018,32,0,1136,4273
+8/27/2024,Wathupitiwala,MaxiDry,Ultimate,1729,1984,35,100,1049,3554
+8/27/2024,Wathupitiwala,MaxiCut,Endurance,883,2756,56,168,597,4869
+8/27/2024,Wathupitiwala,MaxiChem,Zero,1189,2703,22,49,780,4188
+8/28/2024,Wathupitiwala,MaxiFlex,Endurance,1383,1804,8,69,946,4263
+8/29/2024,Koggala,MaxiCut,Ultra,2190,1772,5,166,1137,5232
+8/29/2024,Koggala,MaxiFlex,Endurance,2900,1952,43,26,796,4356
+8/29/2024,Katunayake Phase 1,MaxiChem,Ultimate,2148,2700,3,106,651,3739
+8/29/2024,Wathupitiwala,MaxiChem,Zero,2819,2795,44,79,531,5438
+8/30/2024,Katunayake Phase 1,MaxiCut,Zero,2481,1524,1,134,825,5039
+8/30/2024,Katunayake Phase 2,MaxiCut,Ultimate,2189,2475,70,178,959,2603
+8/31/2024,Wathupitiwala,MaxiDry,Ultimate,2455,1695,15,57,1222,2355
+9/2/2024,Wathupitiwala,MaxiDry,Endurance,940,2571,78,22,1287,2083
+9/2/2024,Katunayake Phase 2,MaxiFlex,Endurance,2797,2262,38,148,1421,3070
+9/3/2024,Katunayake Phase 1,MaxiDry,Endurance,2610,1847,72,63,1361,3773
+9/3/2024,Koggala,MaxiCut,Endurance,2816,1691,69,118,742,4758
+9/3/2024,Wathupitiwala,MaxiChem,Ultimate,1056,2493,25,129,530,2213
+9/3/2024,Wathupitiwala,MaxiChem,Zero,2297,2288,60,148,1055,2230
+9/3/2024,Katunayake Phase 2,MaxiChem,Endurance,1705,1678,60,11,602,3872
+9/3/2024,Wathupitiwala,MaxiDry,Endurance,2840,2648,77,136,871,3524
+9/5/2024,Katunayake Phase 2,MaxiFlex,Ultimate,2795,1725,43,32,1394,5364
+9/5/2024,Katunayake Phase 1,MaxiDry,Ultra,1324,2002,63,140,1272,3116
+9/5/2024,Katunayake Phase 2,MaxiFlex,Ultra,974,2377,12,9,599,5078
+9/5/2024,Katunayake Phase 1,MaxiChem,Ultra,2645,1884,41,66,1384,2098
+9/6/2024,Wathupitiwala,MaxiFlex,Zero,809,2734,17,150,661,5431
+9/6/2024,Katunayake Phase 1,MaxiDry,Zero,2319,1863,45,13,991,3313
+9/6/2024,Katunayake Phase 2,MaxiDry,Ultra,1836,2063,65,136,1046,2320
+9/7/2024,Katunayake Phase 1,MaxiChem,Endurance,839,2529,8,95,1078,5758
+9/7/2024,Koggala,MaxiCut,Ultimate,1694,1604,9,157,896,4850
+9/8/2024,Katunayake Phase 2,MaxiCut,Zero,1571,2762,13,125,1348,3366
+9/8/2024,Katunayake Phase 1,MaxiChem,Endurance,1910,2119,51,16,1033,5129
+9/8/2024,Katunayake Phase 2,MaxiDry,Zero,2083,2431,55,131,1155,2769
+9/8/2024,Koggala,MaxiFlex,Ultimate,1126,1970,55,41,656,4336
+9/8/2024,Katunayake Phase 1,MaxiDry,Zero,2843,2454,77,84,1369,3017
+9/8/2024,Katunayake Phase 1,MaxiChem,Ultra,1356,1900,11,119,850,2841
+9/8/2024,Katunayake Phase 2,MaxiCut,Zero,2920,2169,3,116,1309,3500
+9/9/2024,Koggala,MaxiChem,Ultra,2557,1505,49,15,978,3359
+9/9/2024,Wathupitiwala,MaxiDry,Endurance,1085,2144,9,55,1187,4853
+9/9/2024,Katunayake Phase 1,MaxiChem,Ultimate,2768,2089,45,41,1293,3312
+9/9/2024,Katunayake Phase 1,MaxiChem,Ultra,1867,2713,51,41,602,5308
+9/9/2024,Katunayake Phase 2,MaxiCut,Ultimate,2191,2355,43,27,873,2347
+9/9/2024,Katunayake Phase 1,MaxiFlex,Zero,1742,2097,44,179,654,3982
+9/10/2024,Katunayake Phase 1,MaxiFlex,Endurance,2427,2184,14,78,985,2102
+9/10/2024,Katunayake Phase 2,MaxiFlex,Zero,2101,2730,19,144,1234,4068
+9/10/2024,Katunayake Phase 1,MaxiChem,Ultra,2127,2424,36,111,830,2228
+9/11/2024,Wathupitiwala,MaxiCut,Endurance,2302,2571,19,12,627,3096
+9/11/2024,Katunayake Phase 2,MaxiCut,Zero,2612,1704,4,77,615,4434
+9/11/2024,Koggala,MaxiFlex,Ultra,2714,1933,59,61,812,3438
+9/12/2024,Wathupitiwala,MaxiCut,Endurance,1937,1961,12,153,589,5870
+9/12/2024,Katunayake Phase 1,MaxiDry,Endurance,1414,2672,39,79,1426,3569
+9/13/2024,Koggala,MaxiChem,Ultimate,1480,2156,5,18,517,2391
+9/13/2024,Katunayake Phase 1,MaxiFlex,Endurance,1616,2429,31,78,683,2696
+9/13/2024,Katunayake Phase 1,MaxiDry,Zero,2878,2607,17,165,983,2843
+9/14/2024,Katunayake Phase 1,MaxiCut,Ultra,2678,2403,43,121,1449,3942
+9/14/2024,Katunayake Phase 1,MaxiFlex,Zero,1432,2322,24,105,713,5375
+9/15/2024,Katunayake Phase 2,MaxiChem,Ultra,1242,1719,28,167,653,2920
+9/15/2024,Wathupitiwala,MaxiCut,Ultimate,1428,1934,18,66,1498,5401
+9/15/2024,Wathupitiwala,MaxiDry,Zero,952,2718,5,164,570,2117
+9/15/2024,Koggala,MaxiDry,Ultimate,953,2473,39,165,1398,4134
+9/15/2024,Katunayake Phase 1,MaxiCut,Ultimate,2788,1971,17,176,1257,2968
+9/16/2024,Katunayake Phase 1,MaxiDry,Ultimate,2791,2773,53,75,605,2629
+9/16/2024,Katunayake Phase 2,MaxiChem,Ultra,2696,1924,62,64,960,2961
+9/17/2024,Koggala,MaxiFlex,Endurance,2512,2534,68,178,992,3704
+9/18/2024,Katunayake Phase 2,MaxiDry,Ultra,959,2641,24,130,1487,3109
+9/18/2024,Katunayake Phase 2,MaxiChem,Ultra,1558,2225,72,51,1324,5363
+9/19/2024,Wathupitiwala,MaxiChem,Zero,1585,2760,21,167,596,5810
+9/20/2024,Wathupitiwala,MaxiCut,Ultra,1474,1737,42,31,538,4308
+9/20/2024,Katunayake Phase 2,MaxiChem,Endurance,1417,2687,62,176,1000,2974
+9/20/2024,Katunayake Phase 2,MaxiCut,Ultimate,1817,1954,0,116,1188,5491
+9/20/2024,Koggala,MaxiDry,Ultimate,2147,2736,71,75,667,5229
+9/20/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2878,1933,10,130,715,5864
+9/20/2024,Koggala,MaxiChem,Endurance,2113,2413,64,82,1091,2122
+9/21/2024,Katunayake Phase 1,MaxiCut,Endurance,1430,1723,11,22,856,3263
+9/21/2024,Koggala,MaxiCut,Zero,2127,1813,1,28,1454,2961
+9/23/2024,Wathupitiwala,MaxiDry,Zero,1480,2792,27,48,1404,3228
+9/23/2024,Wathupitiwala,MaxiFlex,Ultra,2972,2027,69,116,563,5952
+9/24/2024,Katunayake Phase 1,MaxiFlex,Endurance,2656,2636,69,144,953,5324
+9/24/2024,Katunayake Phase 1,MaxiChem,Zero,1959,1911,42,167,539,4962
+9/24/2024,Koggala,MaxiDry,Zero,1930,1834,37,13,515,3102
+9/24/2024,Koggala,MaxiChem,Zero,1339,2536,11,148,1229,3065
+9/24/2024,Wathupitiwala,MaxiCut,Endurance,1772,1892,44,29,1046,2485
+9/25/2024,Katunayake Phase 2,MaxiCut,Zero,1835,2617,16,10,541,3164
+9/26/2024,Katunayake Phase 2,MaxiChem,Zero,1304,1913,46,59,1284,3700
+9/27/2024,Wathupitiwala,MaxiChem,Ultra,2646,2225,22,29,740,2030
+9/27/2024,Koggala,MaxiFlex,Ultimate,2356,1592,74,68,748,3435
+9/27/2024,Katunayake Phase 1,MaxiDry,Zero,2330,1591,76,96,997,2754
+9/27/2024,Koggala,MaxiDry,Ultra,840,2120,63,169,637,5433
+9/28/2024,Katunayake Phase 1,MaxiCut,Ultimate,1864,2713,21,9,601,4484
+9/28/2024,Katunayake Phase 2,MaxiFlex,Ultimate,997,2704,42,84,1098,3260
+9/29/2024,Wathupitiwala,MaxiChem,Zero,2624,1590,12,144,1391,3004
+9/29/2024,Katunayake Phase 1,MaxiDry,Ultimate,2372,2072,38,65,1352,3945
+9/29/2024,Wathupitiwala,MaxiCut,Ultimate,1888,2402,26,56,649,5252
+9/29/2024,Katunayake Phase 2,MaxiDry,Ultimate,1415,1946,73,163,1325,3765
+9/30/2024,Koggala,MaxiDry,Ultra,2385,1652,41,67,776,3779
+9/30/2024,Katunayake Phase 1,MaxiCut,Zero,2106,1889,0,152,1487,4575
+10/1/2024,Koggala,MaxiDry,Ultra,2064,2159,52,13,572,2370
+10/1/2024,Katunayake Phase 1,MaxiFlex,Ultra,1293,2529,19,107,638,3127
+10/1/2024,Koggala,MaxiDry,Endurance,1419,1980,26,10,887,4763
+10/3/2024,Katunayake Phase 1,MaxiCut,Ultra,1659,2270,7,26,630,3415
+10/3/2024,Katunayake Phase 2,MaxiFlex,Ultra,2951,1683,65,63,501,3464
+10/3/2024,Wathupitiwala,MaxiFlex,Ultra,1943,1620,40,33,1078,5573
+10/3/2024,Katunayake Phase 1,MaxiFlex,Ultra,2846,2268,31,18,1429,5253
+10/3/2024,Katunayake Phase 2,MaxiDry,Zero,1465,2781,53,45,717,3047
+10/3/2024,Wathupitiwala,MaxiChem,Ultra,1835,1607,68,55,666,5341
+10/4/2024,Katunayake Phase 1,MaxiDry,Ultimate,1728,2596,49,18,1304,2406
+10/5/2024,Katunayake Phase 1,MaxiFlex,Endurance,1130,2741,68,137,809,4001
+10/5/2024,Katunayake Phase 2,MaxiFlex,Ultra,1688,1839,73,168,1447,2242
+10/6/2024,Koggala,MaxiCut,Ultra,1751,1859,57,43,1070,5047
+10/6/2024,Wathupitiwala,MaxiChem,Ultra,1164,2302,59,42,1362,3205
+10/6/2024,Katunayake Phase 1,MaxiCut,Ultra,1616,2724,59,88,925,3951
+10/6/2024,Wathupitiwala,MaxiCut,Endurance,2184,1984,46,145,670,2100
+10/6/2024,Koggala,MaxiCut,Ultimate,856,1838,22,125,698,2938
+10/7/2024,Wathupitiwala,MaxiCut,Ultimate,2633,1706,51,29,673,4147
+10/7/2024,Katunayake Phase 1,MaxiCut,Ultimate,1682,1555,19,9,1051,2462
+10/8/2024,Wathupitiwala,MaxiDry,Ultra,927,1610,79,39,1231,3394
+10/8/2024,Wathupitiwala,MaxiCut,Zero,1489,2307,77,95,1420,5234
+10/8/2024,Katunayake Phase 1,MaxiChem,Ultra,1499,2476,65,150,885,3721
+10/9/2024,Wathupitiwala,MaxiCut,Endurance,2897,2326,22,4,737,5218
+10/9/2024,Katunayake Phase 2,MaxiChem,Zero,2374,1744,74,70,1078,4868
+10/9/2024,Wathupitiwala,MaxiCut,Ultimate,1009,2041,70,156,1289,5396
+10/9/2024,Katunayake Phase 1,MaxiDry,Ultimate,2757,1582,74,67,1036,5831
+10/9/2024,Koggala,MaxiDry,Endurance,2405,1603,43,117,886,4815
+10/10/2024,Wathupitiwala,MaxiFlex,Ultra,1381,2705,53,151,845,4549
+10/10/2024,Katunayake Phase 2,MaxiFlex,Zero,1936,1998,30,54,713,3521
+10/10/2024,Wathupitiwala,MaxiDry,Ultra,2647,2329,37,53,680,4427
+10/10/2024,Wathupitiwala,MaxiDry,Ultimate,1789,2596,59,43,1418,2727
+10/11/2024,Katunayake Phase 1,MaxiCut,Zero,2608,2324,42,124,708,4475
+10/11/2024,Koggala,MaxiDry,Endurance,1650,2124,10,84,1125,4279
+10/11/2024,Katunayake Phase 2,MaxiDry,Zero,2896,2289,32,17,893,4327
+10/12/2024,Wathupitiwala,MaxiFlex,Zero,1443,1700,58,138,1091,3030
+10/12/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2720,2167,47,0,788,4320
+10/12/2024,Wathupitiwala,MaxiChem,Endurance,904,1838,25,121,868,4747
+10/12/2024,Katunayake Phase 1,MaxiCut,Ultimate,2338,2383,19,41,853,2191
+10/12/2024,Katunayake Phase 1,MaxiCut,Endurance,2571,2787,74,99,1200,5180
+10/14/2024,Katunayake Phase 1,MaxiCut,Ultra,1071,2419,72,54,1311,2163
+10/14/2024,Wathupitiwala,MaxiDry,Ultra,912,1567,76,25,985,4724
+10/14/2024,Katunayake Phase 2,MaxiFlex,Endurance,1889,1776,10,17,841,4486
+10/15/2024,Wathupitiwala,MaxiDry,Endurance,2647,2757,17,64,1192,2453
+10/15/2024,Katunayake Phase 1,MaxiChem,Zero,872,1736,49,173,1302,2209
+10/15/2024,Koggala,MaxiCut,Ultimate,2709,1891,61,41,757,4553
+10/15/2024,Wathupitiwala,MaxiCut,Zero,1089,2642,39,87,528,5023
+10/15/2024,Koggala,MaxiDry,Endurance,2325,2309,3,9,1322,4903
+10/16/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2746,2475,0,11,813,3541
+10/16/2024,Wathupitiwala,MaxiFlex,Ultra,1672,2227,29,19,1035,5285
+10/18/2024,Wathupitiwala,MaxiFlex,Ultimate,2801,2216,56,84,728,3482
+10/18/2024,Katunayake Phase 2,MaxiDry,Endurance,2141,2101,17,65,1246,5453
+10/19/2024,Koggala,MaxiChem,Zero,2011,1915,21,70,1219,4365
+10/19/2024,Koggala,MaxiCut,Zero,2630,1518,35,73,1046,4418
+10/20/2024,Katunayake Phase 1,MaxiCut,Endurance,925,2659,38,14,1018,2928
+10/20/2024,Katunayake Phase 1,MaxiChem,Endurance,872,2209,28,157,1341,3168
+10/20/2024,Katunayake Phase 1,MaxiFlex,Ultra,1586,2473,77,69,573,3460
+10/20/2024,Katunayake Phase 2,MaxiCut,Zero,1381,2484,14,33,983,5511
+10/21/2024,Katunayake Phase 1,MaxiDry,Ultimate,2481,2031,27,179,1321,2432
+10/22/2024,Wathupitiwala,MaxiFlex,Endurance,2923,2171,70,168,1260,3153
+10/24/2024,Wathupitiwala,MaxiFlex,Endurance,923,2582,44,111,871,3030
+10/25/2024,Katunayake Phase 1,MaxiFlex,Zero,2372,2799,11,78,747,5201
+10/26/2024,Katunayake Phase 1,MaxiFlex,Endurance,1461,1518,43,87,1434,3625
+10/26/2024,Koggala,MaxiCut,Ultra,1814,2669,3,134,1443,3316
+10/27/2024,Katunayake Phase 2,MaxiCut,Endurance,1014,1777,50,169,1144,5370
+10/27/2024,Katunayake Phase 1,MaxiDry,Endurance,1669,1775,59,98,710,2104
+10/27/2024,Katunayake Phase 2,MaxiChem,Endurance,1082,2220,36,55,726,4908
+10/28/2024,Koggala,MaxiCut,Ultra,2663,1958,68,89,1387,4133
+10/28/2024,Wathupitiwala,MaxiFlex,Ultra,2473,1595,1,47,981,4165
+10/29/2024,Koggala,MaxiFlex,Ultra,1806,2351,72,163,625,3893
+10/29/2024,Katunayake Phase 2,MaxiCut,Ultimate,2261,2724,43,108,1420,5551
+10/29/2024,Katunayake Phase 1,MaxiChem,Zero,1274,2586,41,115,1148,5150
+10/29/2024,Wathupitiwala,MaxiFlex,Endurance,2945,1662,25,72,1050,2809
+10/30/2024,Katunayake Phase 2,MaxiDry,Endurance,2911,2074,39,16,687,5782
+10/30/2024,Katunayake Phase 1,MaxiDry,Endurance,2177,2157,67,13,837,3306
+10/30/2024,Koggala,MaxiDry,Ultra,931,2394,29,61,1243,4267
+10/30/2024,Katunayake Phase 2,MaxiDry,Zero,2051,2187,19,61,754,4072
+10/30/2024,Wathupitiwala,MaxiCut,Ultimate,2956,1894,35,108,1050,5824
+10/31/2024,Katunayake Phase 1,MaxiFlex,Endurance,1850,2115,12,106,872,3716
+10/31/2024,Wathupitiwala,MaxiDry,Endurance,2803,2238,27,50,671,5640
+11/1/2024,Katunayake Phase 2,MaxiDry,Ultra,2458,1963,20,148,1266,4947
+11/1/2024,Wathupitiwala,MaxiDry,Ultra,1741,2714,10,45,1104,5862
+11/1/2024,Katunayake Phase 1,MaxiChem,Ultimate,1061,2351,51,68,949,3760
+11/2/2024,Katunayake Phase 1,MaxiCut,Ultimate,2656,2250,66,150,1254,5161
+11/2/2024,Koggala,MaxiChem,Ultimate,1885,1811,15,145,1469,3040
+11/3/2024,Koggala,MaxiDry,Ultimate,2650,1989,17,120,1136,3423
+11/3/2024,Koggala,MaxiFlex,Ultimate,2703,1749,1,137,1096,2395
+11/3/2024,Katunayake Phase 1,MaxiCut,Ultimate,2294,2707,34,148,1053,2817
+11/4/2024,Wathupitiwala,MaxiCut,Endurance,2198,2652,27,27,1014,4840
+11/5/2024,Katunayake Phase 2,MaxiFlex,Endurance,1458,2129,35,112,823,4775
+11/5/2024,Wathupitiwala,MaxiChem,Zero,2037,1887,77,153,991,4990
+11/6/2024,Wathupitiwala,MaxiDry,Ultra,1823,1602,61,145,1114,5704
+11/6/2024,Koggala,MaxiChem,Ultra,2028,2679,77,71,888,5551
+11/6/2024,Koggala,MaxiCut,Endurance,1141,1709,13,110,1174,3299
+11/7/2024,Katunayake Phase 2,MaxiFlex,Ultra,1070,2370,49,97,531,3918
+11/7/2024,Katunayake Phase 2,MaxiChem,Ultimate,2551,2617,76,11,599,4491
+11/7/2024,Koggala,MaxiFlex,Ultimate,1749,2481,58,116,1177,2880
+11/8/2024,Koggala,MaxiFlex,Ultra,1911,1661,29,44,1014,4892
+11/8/2024,Katunayake Phase 2,MaxiDry,Zero,2181,2636,18,39,1105,4930
+11/9/2024,Katunayake Phase 1,MaxiCut,Zero,1773,2338,45,83,1177,4923
+11/9/2024,Koggala,MaxiDry,Ultra,2260,2507,77,113,831,5985
+11/9/2024,Wathupitiwala,MaxiFlex,Zero,970,2490,10,179,660,5174
+11/10/2024,Koggala,MaxiCut,Ultimate,1373,1615,53,31,1090,2527
+11/10/2024,Wathupitiwala,MaxiCut,Ultra,2438,2199,5,58,1079,5845
+11/10/2024,Katunayake Phase 1,MaxiFlex,Ultra,2232,2713,69,85,550,2181
+11/11/2024,Koggala,MaxiDry,Zero,2814,2279,42,11,770,3625
+11/11/2024,Wathupitiwala,MaxiFlex,Endurance,1450,1915,24,100,812,3325
+11/11/2024,Koggala,MaxiFlex,Zero,2590,2066,59,51,985,2075
+11/12/2024,Katunayake Phase 2,MaxiCut,Endurance,2677,2412,65,43,1312,2737
+11/12/2024,Katunayake Phase 1,MaxiChem,Endurance,809,1642,44,105,961,5986
+11/12/2024,Katunayake Phase 2,MaxiCut,Ultimate,1316,2459,15,155,1478,3014
+11/12/2024,Wathupitiwala,MaxiChem,Zero,1494,2392,15,53,729,5930
+11/13/2024,Katunayake Phase 1,MaxiCut,Ultra,1934,2461,31,53,996,4462
+11/13/2024,Katunayake Phase 2,MaxiFlex,Zero,2760,2139,40,33,925,5015
+11/13/2024,Koggala,MaxiCut,Zero,2735,2033,49,96,872,2145
+11/13/2024,Koggala,MaxiDry,Zero,2619,1832,53,0,586,4804
+11/14/2024,Wathupitiwala,MaxiFlex,Endurance,1790,2673,46,13,1036,5704
+11/14/2024,Katunayake Phase 1,MaxiChem,Ultimate,1001,2110,33,111,911,3702
+11/15/2024,Katunayake Phase 2,MaxiCut,Endurance,2579,1686,78,102,1280,2225
+11/15/2024,Katunayake Phase 1,MaxiFlex,Zero,1162,2308,8,121,1053,4160
+11/15/2024,Katunayake Phase 1,MaxiFlex,Ultra,2078,1639,17,66,824,3563
+11/16/2024,Koggala,MaxiDry,Zero,2155,1882,42,126,1446,4386
+11/16/2024,Wathupitiwala,MaxiCut,Endurance,2815,1688,41,15,1001,3729
+11/17/2024,Katunayake Phase 1,MaxiCut,Zero,2351,2598,6,21,1048,5345
+11/17/2024,Wathupitiwala,MaxiCut,Ultimate,1984,1922,53,166,1464,5385
+11/18/2024,Katunayake Phase 1,MaxiChem,Endurance,2027,2208,71,160,1275,2395
+11/18/2024,Katunayake Phase 2,MaxiFlex,Endurance,1621,1535,26,69,614,5867
+11/18/2024,Koggala,MaxiChem,Ultra,821,2419,12,1,1197,2432
+11/19/2024,Katunayake Phase 2,MaxiDry,Endurance,1490,2735,68,132,855,3909
+11/19/2024,Katunayake Phase 2,MaxiDry,Endurance,1713,2170,75,129,813,4848
+11/20/2024,Katunayake Phase 2,MaxiChem,Endurance,1026,1775,3,49,1344,2974
+11/20/2024,Wathupitiwala,MaxiDry,Endurance,1448,2083,52,37,1475,3336
+11/20/2024,Wathupitiwala,MaxiCut,Zero,2629,1749,65,21,1058,5772
+11/21/2024,Katunayake Phase 1,MaxiChem,Ultra,1402,1956,5,139,598,2161
+11/21/2024,Wathupitiwala,MaxiFlex,Ultimate,2965,2231,14,119,1478,4668
+11/21/2024,Katunayake Phase 1,MaxiCut,Ultimate,2257,2788,77,172,1410,4593
+11/21/2024,Katunayake Phase 1,MaxiDry,Zero,1236,2220,3,134,572,4999
+11/22/2024,Koggala,MaxiChem,Endurance,1240,1915,28,56,895,5388
+11/22/2024,Katunayake Phase 2,MaxiCut,Zero,2424,2138,17,155,1254,3794
+11/22/2024,Koggala,MaxiChem,Endurance,2510,2293,58,22,1056,2941
+11/23/2024,Katunayake Phase 1,MaxiCut,Ultimate,2013,1617,12,53,556,2012
+11/24/2024,Katunayake Phase 1,MaxiFlex,Endurance,1578,1560,46,39,1216,2679
+11/25/2024,Katunayake Phase 1,MaxiFlex,Ultra,877,1970,35,8,880,2353
+11/25/2024,Katunayake Phase 1,MaxiChem,Ultra,2089,2403,76,82,1373,3222
+11/25/2024,Koggala,MaxiFlex,Ultimate,1155,2746,20,125,1336,5277
+11/26/2024,Koggala,MaxiDry,Zero,1461,1755,22,124,1282,5303
+11/26/2024,Koggala,MaxiChem,Zero,950,1700,60,71,1203,3109
+11/26/2024,Katunayake Phase 1,MaxiFlex,Endurance,2496,2520,43,76,1284,5691
+11/26/2024,Katunayake Phase 2,MaxiFlex,Zero,1001,2158,49,96,1360,4554
+11/28/2024,Koggala,MaxiChem,Ultra,1479,2716,28,118,691,4871
+11/30/2024,Katunayake Phase 2,MaxiFlex,Zero,2429,2162,60,158,1074,5509
+11/30/2024,Koggala,MaxiFlex,Ultimate,1074,2616,16,54,629,4835
+11/30/2024,Katunayake Phase 2,MaxiChem,Zero,1360,1793,78,40,1485,3018
+11/30/2024,Katunayake Phase 1,MaxiDry,Zero,991,2474,41,127,1447,3018
+12/1/2024,Katunayake Phase 2,MaxiCut,Ultimate,2805,1609,5,73,1476,4427
+12/1/2024,Wathupitiwala,MaxiFlex,Ultimate,1458,1691,77,42,1395,3979
+12/2/2024,Katunayake Phase 1,MaxiCut,Zero,2805,2789,2,179,1466,5546
+12/2/2024,Katunayake Phase 1,MaxiDry,Endurance,2148,2201,5,86,1290,5057
+12/3/2024,Katunayake Phase 2,MaxiFlex,Zero,1795,2474,4,25,709,4860
+12/3/2024,Katunayake Phase 1,MaxiFlex,Ultimate,2131,1945,4,9,1370,3116
+12/3/2024,Wathupitiwala,MaxiChem,Endurance,1044,2792,57,67,1271,3788
+12/3/2024,Wathupitiwala,MaxiDry,Endurance,2807,2096,66,157,1319,5073
+12/4/2024,Wathupitiwala,MaxiChem,Ultimate,1032,2752,7,33,791,5542
+12/4/2024,Katunayake Phase 1,MaxiDry,Zero,2690,2265,17,177,1370,2928
+12/5/2024,Wathupitiwala,MaxiCut,Zero,2322,2489,31,8,542,3989
+12/5/2024,Katunayake Phase 1,MaxiCut,Ultimate,2572,2361,23,144,1411,5745
+12/5/2024,Katunayake Phase 1,MaxiFlex,Zero,2844,1596,26,8,823,4773
+12/5/2024,Katunayake Phase 2,MaxiCut,Ultra,2093,2029,11,68,1041,3356
+12/5/2024,Koggala,MaxiCut,Ultra,1758,2217,70,54,1263,3612
+12/6/2024,Koggala,MaxiChem,Ultra,1624,1807,40,37,1421,2404
+12/6/2024,Koggala,MaxiCut,Ultra,2116,2791,46,138,994,5333
+12/6/2024,Katunayake Phase 2,MaxiChem,Ultra,966,1586,62,18,697,2707
+12/7/2024,Koggala,MaxiChem,Endurance,2390,1692,79,52,513,5906
+12/7/2024,Katunayake Phase 1,MaxiCut,Endurance,1902,2260,28,39,1139,2875
+12/7/2024,Wathupitiwala,MaxiFlex,Ultra,961,2070,67,179,906,2561
+12/7/2024,Wathupitiwala,MaxiFlex,Zero,1341,1882,27,148,1032,4510
+12/7/2024,Wathupitiwala,MaxiCut,Zero,1962,1887,77,6,1479,3821
+12/7/2024,Katunayake Phase 1,MaxiFlex,Zero,2473,2770,40,176,929,4825
+12/8/2024,Katunayake Phase 1,MaxiChem,Ultra,1159,2342,21,114,1336,4835
+12/9/2024,Wathupitiwala,MaxiDry,Endurance,2444,1998,24,34,1080,2659
+12/9/2024,Katunayake Phase 1,MaxiChem,Ultra,2331,2526,73,104,1353,4880
+12/10/2024,Katunayake Phase 2,MaxiFlex,Endurance,2936,2359,10,12,1018,3172
+12/10/2024,Katunayake Phase 1,MaxiChem,Ultimate,1161,1734,54,146,941,5326
+12/11/2024,Wathupitiwala,MaxiCut,Zero,876,2233,60,145,702,3447
+12/11/2024,Wathupitiwala,MaxiDry,Zero,2099,2306,58,148,982,5319
+12/11/2024,Katunayake Phase 1,MaxiFlex,Ultimate,1978,2226,27,96,646,3225
+12/11/2024,Katunayake Phase 2,MaxiDry,Ultra,2317,1794,57,1,1086,2068
+12/11/2024,Koggala,MaxiFlex,Endurance,1911,1795,63,37,628,2660
+12/11/2024,Wathupitiwala,MaxiFlex,Ultimate,1525,2173,48,92,1146,2362
+12/11/2024,Katunayake Phase 2,MaxiDry,Ultra,2634,1814,25,167,511,4027
+12/12/2024,Wathupitiwala,MaxiChem,Ultra,1899,2666,17,121,1157,3126
+12/13/2024,Katunayake Phase 1,MaxiChem,Zero,936,2107,46,100,932,2711
+12/13/2024,Katunayake Phase 1,MaxiChem,Zero,2224,2382,44,79,754,5394
+12/13/2024,Koggala,MaxiFlex,Endurance,2666,1928,74,86,1176,3009
+12/13/2024,Wathupitiwala,MaxiCut,Ultimate,2879,2129,41,94,1267,4100
+12/14/2024,Wathupitiwala,MaxiCut,Zero,962,2511,34,153,1024,3897
+12/14/2024,Katunayake Phase 1,MaxiCut,Endurance,2199,2394,65,87,723,2595
+12/14/2024,Katunayake Phase 2,MaxiChem,Endurance,2986,2498,43,179,1397,3221
+12/14/2024,Katunayake Phase 2,MaxiDry,Zero,2810,2430,72,129,903,4972
+12/14/2024,Wathupitiwala,MaxiChem,Zero,2846,2775,10,109,1209,4111
+12/15/2024,Wathupitiwala,MaxiFlex,Ultra,2303,2082,12,161,902,4026
+12/15/2024,Koggala,MaxiChem,Ultimate,2397,1521,26,108,1474,2061
+12/15/2024,Wathupitiwala,MaxiChem,Ultra,852,2745,28,16,1339,5771
+12/15/2024,Koggala,MaxiDry,Ultimate,1168,1658,76,171,931,4803
+12/16/2024,Koggala,MaxiChem,Ultimate,978,2324,75,98,919,4162
+12/16/2024,Katunayake Phase 1,MaxiFlex,Ultra,1643,1946,2,50,892,4349
+12/17/2024,Katunayake Phase 1,MaxiDry,Ultimate,800,1570,76,80,569,5232
+12/17/2024,Wathupitiwala,MaxiChem,Endurance,1639,2760,1,5,525,5347
+12/17/2024,Wathupitiwala,MaxiDry,Zero,2057,2357,9,129,848,5594
+12/19/2024,Katunayake Phase 2,MaxiChem,Ultimate,1157,1970,46,99,1385,5300
+12/20/2024,Wathupitiwala,MaxiDry,Ultimate,2279,2605,41,179,938,5183
+12/20/2024,Katunayake Phase 2,MaxiChem,Zero,1224,1995,54,41,1297,4650
+12/20/2024,Koggala,MaxiFlex,Zero,1853,2142,13,148,720,4027
+12/20/2024,Katunayake Phase 2,MaxiFlex,Ultimate,1601,2039,26,19,748,5237
+12/21/2024,Wathupitiwala,MaxiChem,Ultra,2841,1953,54,40,1444,5629
+12/22/2024,Wathupitiwala,MaxiFlex,Ultimate,2522,2289,41,17,1427,5078
+12/22/2024,Katunayake Phase 2,MaxiCut,Endurance,1932,1889,63,145,1386,3031
+12/22/2024,Katunayake Phase 2,MaxiFlex,Zero,2376,2621,38,35,1481,4327
+12/23/2024,Katunayake Phase 1,MaxiFlex,Zero,904,2791,15,139,928,3333
+12/23/2024,Koggala,MaxiChem,Zero,1219,2467,18,97,944,5593
+12/24/2024,Katunayake Phase 2,MaxiCut,Zero,982,2059,19,15,661,5963
+12/24/2024,Koggala,MaxiCut,Ultra,2428,1883,25,86,1285,5351
+12/25/2024,Wathupitiwala,MaxiCut,Ultra,1495,2648,41,12,1108,5598
+12/25/2024,Katunayake Phase 2,MaxiFlex,Ultra,1341,1766,75,80,1393,2221
+12/25/2024,Katunayake Phase 1,MaxiCut,Ultimate,1503,1674,37,120,1016,5677
+12/25/2024,Katunayake Phase 1,MaxiDry,Zero,1831,1608,11,19,555,3092
+12/25/2024,Koggala,MaxiDry,Zero,2249,2321,68,170,1189,3218
+12/25/2024,Koggala,MaxiCut,Zero,1251,1810,30,121,1226,2222
+12/26/2024,Wathupitiwala,MaxiCut,Endurance,2940,2370,73,139,861,2235
+12/26/2024,Katunayake Phase 1,MaxiDry,Ultimate,1882,2344,52,176,1228,4456
+12/28/2024,Wathupitiwala,MaxiCut,Ultra,1957,2528,70,172,924,5185
+12/29/2024,Wathupitiwala,MaxiDry,Ultimate,1682,2410,31,107,639,5893
+12/29/2024,Katunayake Phase 1,MaxiDry,Ultra,2599,1568,53,29,551,5071
+12/30/2024,Katunayake Phase 2,MaxiDry,Zero,1166,1928,26,145,685,5320
+12/30/2024,Koggala,MaxiChem,Zero,2782,2670,56,16,1041,3901
+12/30/2024,Katunayake Phase 1,MaxiChem,Ultimate,2655,2261,12,105,994,3417
+12/30/2024,Katunayake Phase 1,MaxiCut,Ultimate,2760,1555,68,51,994,5981
+12/30/2024,Wathupitiwala,MaxiCut,Ultra,1811,2031,53,92,719,3172
+12/30/2024,Katunayake Phase 1,MaxiChem,Endurance,1018,2515,47,18,868,5478
